@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":270,"edges":868,"detailed":264,"pending":6,"not_outlined":166,"topics":3720},
+  "stats": {"vertices":270,"edges":871,"detailed":270,"pending":0,"not_outlined":166,"topics":3823},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -19,7 +19,7 @@
     {"code":"AM","name":"Аналитическая механика","count":24,"source":"docs/curriculum/AM.md","blob":"7da013d1aa6c796f54d618945e478c2e37f8556d","detailed":24,"pending":0,"not_outlined":0},
     {"code":"NM","name":"Численные методы","count":14,"source":"docs/curriculum/NM.md","blob":"623879c4158a2c88abcd6f873fd212fb997a99a0","detailed":14,"pending":0,"not_outlined":0},
     {"code":"MEAS","name":"Теория меры и интеграл Лебега","count":14,"source":"docs/curriculum/MEAS.md","blob":"6e3a7b1156b5e23405da1140ca7e57a6822674ce","detailed":14,"pending":0,"not_outlined":0},
-    {"code":"FA","name":"Функциональный анализ","count":18,"source":"docs/curriculum/FA.md","blob":"9bdc215fe882c9124da7a989664e27a428d40546","detailed":12,"pending":6,"not_outlined":0},
+    {"code":"FA","name":"Функциональный анализ","count":18,"source":"docs/curriculum/FA.md","blob":"d0b2bf55bb90bad8d62f69969df14cab9f977804","detailed":18,"pending":0,"not_outlined":0},
     {"code":"DIST","name":"Обобщённые функции","count":10,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":10},
     {"code":"SPEC","name":"Спектральная теория","count":12,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":12},
     {"code":"TEN","name":"Тензорный анализ","count":18,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":18},
@@ -297,12 +297,12 @@
     ["FA-10","Слабая и слабая-* топологии","FA-E","IV","outline_detailed",17,["FA-07","FA-08","TOP-05"],""],
     ["FA-11","Теорема Банаха–Алаоглу и компактность в двойственных пространствах","FA-E","IV","outline_detailed",16,["FA-10","TOP-08","TOP-07","MEAS-04"],""],
     ["FA-12","Рефлексивность и слабая компактность","FA-E","IV","outline_detailed",17,["FA-11","FA-04","FA-07"],""],
-    ["FA-13","Компактные операторы и конечномерные аппроксимации","FA-F","IV","outline_pending",0,["FA-05","FA-04","FA-12"],""],
-    ["FA-14","Альтернатива Фредгольма и компактные возмущения","FA-F","IV","outline_pending",0,["FA-13","FA-09","FA-07"],""],
-    ["FA-15","Плотно определённые, замкнутые и сопряжённые операторы","FA-F","IV","outline_pending",0,["FA-09","FA-05","FA-04"],""],
-    ["FA-16","Билинейные формы, теорема Лакса–Мильграма и слабые задачи","FA-G","IV","outline_pending",0,["FA-12","FA-03","FA-09","CV-10"],""],
-    ["FA-17","Соболевские пространства и слабые производные","FA-G","IV","outline_pending",0,["FA-12","MEAS-13","MEAS-10"],""],
-    ["FA-18","Компактные вложения и функционально-аналитические приложения","FA-G","IV","outline_pending",0,["FA-17","FA-16","FA-13","CV-12"],""]
+    ["FA-13","Компактные операторы и конечномерные аппроксимации","FA-F","IV","outline_detailed",17,["FA-05","FA-04","FA-12","FA-07"],""],
+    ["FA-14","Альтернатива Фредгольма и компактные возмущения","FA-F","IV","outline_detailed",17,["FA-13","FA-09","FA-07"],""],
+    ["FA-15","Плотно определённые, замкнутые и сопряжённые операторы","FA-F","IV","outline_detailed",17,["FA-09","FA-05","FA-04","MEAS-13"],""],
+    ["FA-16","Билинейные формы, теорема Лакса–Мильграма и слабые задачи","FA-G","IV","outline_detailed",17,["FA-12","FA-03","FA-09","CV-10","MEAS-13"],""],
+    ["FA-17","Соболевские пространства и слабые производные","FA-G","IV","outline_detailed",18,["FA-12","MEAS-13","MEAS-10"],""],
+    ["FA-18","Компактные вложения и функционально-аналитические приложения","FA-G","IV","outline_detailed",17,["FA-17","FA-16","FA-13","CV-12"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
