@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 400,
-  "stats": {"vertices":188,"edges":572,"detailed":182,"pending":6,"not_outlined":212,"topics":2419},
+  "stats": {"vertices":188,"edges":574,"detailed":188,"pending":0,"not_outlined":212,"topics":2522},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -14,7 +14,7 @@
     {"code":"ODE","name":"Дифференциальные уравнения","count":24,"source":"docs/curriculum/ODE.md","blob":"ca0aa2774eeea694a115c230ed54e9dc3b9b3f2a","detailed":24,"pending":0,"not_outlined":0},
     {"code":"CA","name":"Комплексный анализ","count":20,"source":"docs/curriculum/CA.md","blob":"97c719b1a65b56490d05b2dba77a83a995073c05","detailed":20,"pending":0,"not_outlined":0},
     {"code":"PR","name":"Теория вероятностей","count":18,"source":"docs/curriculum/PR.md","blob":"b90c64695f568eb50b5bff94c59a8235aac080bd","detailed":18,"pending":0,"not_outlined":0},
-    {"code":"TOP","name":"Топология","count":20,"source":"docs/curriculum/TOP.md","blob":"cbc3987d6c59957cf59336827dbbc22360928204","detailed":14,"pending":6,"not_outlined":0},
+    {"code":"TOP","name":"Топология","count":20,"source":"docs/curriculum/TOP.md","blob":"e8a873b735b38d8613596b772413c7e32c86d57f","detailed":20,"pending":0,"not_outlined":0},
     {"code":"CV","name":"Вариационное исчисление","count":12,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":12},
     {"code":"AM","name":"Аналитическая механика","count":24,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":24},
     {"code":"NM","name":"Численные методы","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
@@ -213,12 +213,12 @@
     ["TOP-12","Топологические многообразия и поверхности","TOP-D","III","outline_detailed",15,["TOP-06","TOP-07","TOP-10","TOP-11","AG-10"],""],
     ["TOP-13","Гомотопии, ретракции и гомотопическая эквивалентность","TOP-E","III","outline_detailed",15,["TOP-05","TOP-06","TOP-10","TOP-11"],""],
     ["TOP-14","Фундаментальная группа и простосвязность","TOP-E","III","outline_detailed",16,["TOP-13","AA-04"],""],
-    ["TOP-15","Накрытия и поднятие путей","TOP-E","IV","outline_pending",0,["TOP-08","TOP-12","TOP-14","AA-05"],""],
-    ["TOP-16","Вычисление фундаментальных групп и теорема ван Кампена","TOP-E","IV","outline_pending",0,["TOP-14","TOP-15","AA-07"],""],
-    ["TOP-17","Классификация накрытий и топология плоских областей","TOP-E","IV","outline_pending",0,["TOP-12","TOP-15","TOP-16"],""],
-    ["TOP-18","Симплициальные и клеточные комплексы","TOP-F","III","outline_pending",0,["TOP-06","TOP-12","TOP-13"],""],
-    ["TOP-19","Цепные комплексы и введение в гомологии","TOP-F","IV","outline_pending",0,["TOP-18","AA-13","AA-14"],""],
-    ["TOP-20","Эйлерова характеристика, степень и топологические инварианты","TOP-F","IV","outline_pending",0,["TOP-16","TOP-19","LA-02"],""]
+    ["TOP-15","Накрытия и поднятие путей","TOP-E","IV","outline_detailed",16,["TOP-08","TOP-12","TOP-14","AA-05"],""],
+    ["TOP-16","Вычисление фундаментальных групп и теорема ван Кампена","TOP-E","IV","outline_detailed",17,["TOP-14","TOP-15","AA-07"],""],
+    ["TOP-17","Классификация накрытий и топология плоских областей","TOP-E","IV","outline_detailed",18,["TOP-12","TOP-15","TOP-16"],""],
+    ["TOP-18","Симплициальные и клеточные комплексы","TOP-F","III","outline_detailed",16,["TOP-06","TOP-12","TOP-13","AG-09"],""],
+    ["TOP-19","Цепные комплексы и введение в гомологии","TOP-F","IV","outline_detailed",18,["TOP-18","AA-13","AA-14","TOP-16"],""],
+    ["TOP-20","Эйлерова характеристика, степень и топологические инварианты","TOP-F","IV","outline_detailed",18,["TOP-16","TOP-19","LA-02"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
