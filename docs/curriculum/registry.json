@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":280,"edges":902,"detailed":275,"pending":5,"not_outlined":156,"topics":3903},
+  "stats": {"vertices":280,"edges":906,"detailed":280,"pending":0,"not_outlined":156,"topics":3989},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -20,7 +20,7 @@
     {"code":"NM","name":"Численные методы","count":14,"source":"docs/curriculum/NM.md","blob":"623879c4158a2c88abcd6f873fd212fb997a99a0","detailed":14,"pending":0,"not_outlined":0},
     {"code":"MEAS","name":"Теория меры и интеграл Лебега","count":14,"source":"docs/curriculum/MEAS.md","blob":"6e3a7b1156b5e23405da1140ca7e57a6822674ce","detailed":14,"pending":0,"not_outlined":0},
     {"code":"FA","name":"Функциональный анализ","count":18,"source":"docs/curriculum/FA.md","blob":"d0b2bf55bb90bad8d62f69969df14cab9f977804","detailed":18,"pending":0,"not_outlined":0},
-    {"code":"DIST","name":"Обобщённые функции","count":10,"source":"docs/curriculum/DIST.md","blob":"bc0c270bf25abcdb27e21b6f52a8661892ab26e5","detailed":5,"pending":5,"not_outlined":0},
+    {"code":"DIST","name":"Обобщённые функции","count":10,"source":"docs/curriculum/DIST.md","blob":"52f5c8f42ed4faf42964d7e09060f8c354be7782","detailed":10,"pending":0,"not_outlined":0},
     {"code":"SPEC","name":"Спектральная теория","count":12,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":12},
     {"code":"TEN","name":"Тензорный анализ","count":18,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":18},
     {"code":"DG","name":"Дифференциальная геометрия","count":22,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":22},
@@ -304,15 +304,15 @@
     ["FA-17","Соболевские пространства и слабые производные","FA-G","IV","outline_detailed",18,["FA-12","MEAS-13","MEAS-10"],""],
     ["FA-18","Компактные вложения и функционально-аналитические приложения","FA-G","IV","outline_detailed",17,["FA-17","FA-16","FA-13","CV-12"],""],
     ["DIST-01","Пробные функции и топология пространства D","DIST-A","III","outline_detailed",16,["FA-01","FA-02","MA-23","MEAS-11","TOP-08"],""],
-    ["DIST-02","Распределения, порядок и локализация","DIST-A","III","outline_detailed",16,["DIST-01","MEAS-12","FA-08"],""],
+    ["DIST-02","Распределения, порядок и локализация","DIST-A","III","outline_detailed",16,["DIST-01","MEAS-12","FA-08","FA-07"],""],
     ["DIST-03","Дельта-функция и сингулярные распределения","DIST-B","III","outline_detailed",16,["DIST-02","MA-10"],""],
-    ["DIST-04","Дифференцирование, умножение и преобразование распределений","DIST-B","IV","outline_detailed",16,["DIST-03","MEAS-13","FA-17","MA-28"],""],
+    ["DIST-04","Дифференцирование, умножение и преобразование распределений","DIST-B","IV","outline_detailed",16,["DIST-03","MEAS-13","FA-17","MA-28","VA-10"],""],
     ["DIST-05","Регуляризация и сходимость распределений","DIST-B","IV","outline_detailed",16,["DIST-04","MEAS-10","FA-10"],""],
-    ["DIST-06","Тензорное произведение и свёртка распределений","DIST-C","IV","outline_pending",0,["DIST-05","MEAS-09"],""],
-    ["DIST-07","Пространство Шварца и темперированные распределения","DIST-D","IV","outline_pending",0,["DIST-05","FA-02"],""],
-    ["DIST-08","Преобразование Фурье на S и S′","DIST-D","IV","outline_pending",0,["DIST-07","DIST-06","MA-20"],""],
-    ["DIST-09","Фундаментальные решения дифференциальных операторов","DIST-E","IV","outline_pending",0,["DIST-08","VA-10","ODE-24"],""],
-    ["DIST-10","Распределительные уравнения, функции Грина и физические источники","DIST-E","IV","outline_pending",0,["DIST-09","FA-16","FA-18","CA-13"],""]
+    ["DIST-06","Тензорное произведение и свёртка распределений","DIST-C","IV","outline_detailed",17,["DIST-05","MEAS-09"],""],
+    ["DIST-07","Пространство Шварца и темперированные распределения","DIST-D","IV","outline_detailed",17,["DIST-05","FA-02"],""],
+    ["DIST-08","Преобразование Фурье на S и S′","DIST-D","IV","outline_detailed",17,["DIST-07","DIST-06","MA-20"],""],
+    ["DIST-09","Фундаментальные решения дифференциальных операторов","DIST-E","IV","outline_detailed",17,["DIST-08","VA-10","ODE-24","ODE-07"],""],
+    ["DIST-10","Распределительные уравнения, функции Грина и физические источники","DIST-E","IV","outline_detailed",18,["DIST-09","FA-16","FA-18","CA-13","FA-15"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
