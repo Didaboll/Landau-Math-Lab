@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":200,"edges":614,"detailed":194,"pending":6,"not_outlined":236,"topics":2612},
+  "stats": {"vertices":200,"edges":616,"detailed":200,"pending":0,"not_outlined":236,"topics":2710},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -15,7 +15,7 @@
     {"code":"CA","name":"Комплексный анализ","count":20,"source":"docs/curriculum/CA.md","blob":"97c719b1a65b56490d05b2dba77a83a995073c05","detailed":20,"pending":0,"not_outlined":0},
     {"code":"PR","name":"Теория вероятностей","count":18,"source":"docs/curriculum/PR.md","blob":"b90c64695f568eb50b5bff94c59a8235aac080bd","detailed":18,"pending":0,"not_outlined":0},
     {"code":"TOP","name":"Топология","count":20,"source":"docs/curriculum/TOP.md","blob":"e8a873b735b38d8613596b772413c7e32c86d57f","detailed":20,"pending":0,"not_outlined":0},
-    {"code":"CV","name":"Вариационное исчисление","count":12,"source":"docs/curriculum/CV.md","blob":"097f1740cafc17dd55823535c3bae9e789f7cbd2","detailed":6,"pending":6,"not_outlined":0},
+    {"code":"CV","name":"Вариационное исчисление","count":12,"source":"docs/curriculum/CV.md","blob":"210dd5f3b9306a36226b460e2a78453d227a87fe","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AM","name":"Аналитическая механика","count":24,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":24},
     {"code":"NM","name":"Численные методы","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
     {"code":"MEAS","name":"Теория меры и интеграл Лебега","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
@@ -222,17 +222,17 @@
     ["TOP-19","Цепные комплексы и введение в гомологии","TOP-F","IV","outline_detailed",18,["TOP-18","AA-13","AA-14","TOP-16"],""],
     ["TOP-20","Эйлерова характеристика, степень и топологические инварианты","TOP-F","IV","outline_detailed",18,["TOP-16","TOP-19","LA-02"],""],
     ["CV-01","Функционалы, допустимые классы и вариации","CV-A","II","outline_detailed",15,["MA-13","MA-20","MA-22","MA-24","LA-09","TOP-03"],""],
-    ["CV-02","Первая вариация и уравнение Эйлера–Лагранжа","CV-A","III","outline_detailed",15,["CV-01","MA-23","ODE-01"],""],
+    ["CV-02","Первая вариация и уравнение Эйлера–Лагранжа","CV-A","III","outline_detailed",15,["CV-01","MA-23","ODE-01","MA-25"],""],
     ["CV-03","Системы экстремалей, первые интегралы и параметризация","CV-A","III","outline_detailed",15,["CV-02","ODE-04","ODE-12","MA-25"],""],
     ["CV-04","Свободные концы, подвижные границы и трансверсальность","CV-B","III","outline_detailed",15,["CV-03","MA-26"],""],
     ["CV-05","Вариационные задачи с ограничениями","CV-B","III","outline_detailed",15,["CV-04","MA-26"],""],
     ["CV-06","Высшие производные, кусочные экстремали и угловые условия","CV-B","IV","outline_detailed",15,["CV-04","ODE-07"],""],
-    ["CV-07","Вторая вариация и условие Лежандра","CV-C","III","outline_pending",0,["CV-05","CV-06","MA-23","LA-12"],""],
-    ["CV-08","Уравнение Якоби и сопряжённые точки","CV-C","IV","outline_pending",0,["CV-07","ODE-08","ODE-12"],""],
-    ["CV-09","Достаточные условия, функция Вейерштрасса и выпуклость","CV-C","IV","outline_pending",0,["CV-08","CV-03"],""],
-    ["CV-10","Вариации полей и многомерные функционалы","CV-D","IV","outline_pending",0,["CV-06","CV-07","MA-27","VA-10","VA-14"],""],
-    ["CV-11","Слабые производные, допустимые пространства и компактность","CV-E","IV","outline_pending",0,["CV-10","TOP-09","MA-17","LA-13"],""],
-    ["CV-12","Прямой метод и вариационные приближения","CV-E","IV","outline_pending",0,["CV-11","CV-09","ODE-12"],""]
+    ["CV-07","Вторая вариация и условие Лежандра","CV-C","III","outline_detailed",15,["CV-05","CV-06","MA-23","LA-12"],""],
+    ["CV-08","Уравнение Якоби и сопряжённые точки","CV-C","IV","outline_detailed",16,["CV-07","ODE-08","ODE-12"],""],
+    ["CV-09","Достаточные условия, функция Вейерштрасса и выпуклость","CV-C","IV","outline_detailed",16,["CV-08","CV-03","VA-12"],""],
+    ["CV-10","Вариации полей и многомерные функционалы","CV-D","IV","outline_detailed",16,["CV-06","CV-07","MA-27","VA-10","VA-14"],""],
+    ["CV-11","Слабые производные, допустимые пространства и компактность","CV-E","IV","outline_detailed",17,["CV-10","TOP-09","MA-17","LA-13"],""],
+    ["CV-12","Прямой метод и вариационные приближения","CV-E","IV","outline_detailed",18,["CV-11","CV-09","ODE-12"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
