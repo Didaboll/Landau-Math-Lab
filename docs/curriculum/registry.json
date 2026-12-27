@@ -2,8 +2,8 @@
   "schema": 1,
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
-  "planned_slots": 400,
-  "stats": {"vertices":188,"edges":574,"detailed":188,"pending":0,"not_outlined":212,"topics":2522},
+  "planned_slots": 436,
+  "stats": {"vertices":188,"edges":574,"detailed":188,"pending":0,"not_outlined":248,"topics":2522},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -27,7 +27,9 @@
     {"code":"LIE","name":"Теория групп и алгебр Ли","count":16,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":16},
     {"code":"REP","name":"Теория представлений","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
     {"code":"SP","name":"Стохастические процессы","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
-    {"code":"MP","name":"Математическая физика","count":24,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":24}
+    {"code":"MP","name":"Математическая физика","count":24,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":24},
+    {"code":"AT","name":"Алгебраическая топология","count":18,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":18},
+    {"code":"DT","name":"Дифференциальная топология","count":18,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":18}
   ],
   "chapter_fields": ["id","title","section","level","status","topics","prerequisites","external"],
   "chapters": [

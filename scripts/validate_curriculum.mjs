@@ -12,8 +12,8 @@ function planFromRoadmap(s){
     const m=l.match(/^\|\s*\d+\s*\|\s*([A-Z]{2,4})\s*\|\s*([^|]+?)\s*\|\s*(\d+)\s*\|\s*C\d{3}–C\d{3}\s*\|$/u);
     if(m)plan.push({code:m[1],name:m[2].trim(),count:Number(m[3])});
   }
-  assert(plan.length===23&&new Set(plan.map(p=>p.code)).size===23,"Expected FND + 22 disciplines");
-  assert(plan.reduce((n,p)=>n+p.count,0)===400,"Current plan must total 400; amend validator only with approved plan change");
+  assert(plan.length===25&&new Set(plan.map(p=>p.code)).size===25,"Expected FND + 24 disciplines");
+  assert(plan.reduce((n,p)=>n+p.count,0)===436,"Current plan must total 436; amend validator only with approved plan change");
   assert(plan.every(p=>p.count>0&&p.count<100),"Invalid slot count");
   return plan;
 }
@@ -67,7 +67,7 @@ function buildRegistry(roadmap,files,bridges){
   }
   for(const code of Object.keys(files))assert(plan.some(p=>p.code===code),"Unknown outline "+code);
   const stats=graphStats(chapters,bridges);
-  return {schema:1,graph_status:"preliminary_until_P04",edge_direction:"chapter_to_prerequisite",planned_slots:400,stats:{vertices:stats.vertices,edges:stats.edges,detailed:stats.detailed,pending:stats.pending,not_outlined:400-stats.vertices,topics:stats.topics},disciplines,chapter_fields:["id","title","section","level","status","topics","prerequisites","external"],chapters:chapters.map(c=>[c.id,c.title,c.section,c.level,c.status,c.topics,c.prerequisites,c.external]),candidate_bridges:bridges};
+  return {schema:1,graph_status:"preliminary_until_P04",edge_direction:"chapter_to_prerequisite",planned_slots:436,stats:{vertices:stats.vertices,edges:stats.edges,detailed:stats.detailed,pending:stats.pending,not_outlined:436-stats.vertices,topics:stats.topics},disciplines,chapter_fields:["id","title","section","level","status","topics","prerequisites","external"],chapters:chapters.map(c=>[c.id,c.title,c.section,c.level,c.status,c.topics,c.prerequisites,c.external]),candidate_bridges:bridges};
 }
 
 function encodeRegistry(r){
