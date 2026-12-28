@@ -6,20 +6,21 @@
   "scripts": {
     "dev": "astro dev --host 127.0.0.1 --port 4321",
     "build": "astro build",
-    "preview": "astro preview --host 127.0.0.1 --port 4321"
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "check:types": "tsc --noEmit --project tsconfig.json"
   },
   "dependencies": {
-    "astro": "7.4.9",
+    "astro": "7.5.3",
     "@astrojs/starlight": "0.42.0",
     "starlight-theme-nova": "0.12.3",
     "@astrojs/react": "7.1.11",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "katex": "0.19.4"
   },
   "devDependencies": {
     "typescript": "6.0.3",
-    "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0"
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0"
   }
 }

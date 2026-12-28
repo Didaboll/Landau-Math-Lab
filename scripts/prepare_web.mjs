@@ -22,5 +22,6 @@ if(mode==="--write"){
  writeFileSync(join(gen,"sidebar.json"),JSON.stringify([{label:"Обзор",items:[{slug:"math",label:"Программа"},{slug:"routes",label:"Маршруты"},{slug:"status",label:"Состояние"},{slug:"smoke",label:"Проверка компонентов"}]},...c.disciplines.map(d=>({label:d.title,collapsed:true,items:d.chapters.map(r=>({slug:r.slug,label:r.id+" — "+r.title}))}))],null,2));
  writeFileSync(join(gen,"routes.json"),JSON.stringify(c.routes.map(r=>({...r,links:r.order.map(id=>({id,url:c.chapters.find(q=>q.id===id).url}))})),null,2));
  const publicDir=join(root,"apps/web/public/legacy");mkdirSync(publicDir,{recursive:true});copyFileSync(join(root,"releases/landau_math_lab_7_chapter.html"),join(publicDir,"ten-12.html"));
+ for(const name of ["THIRD_PARTY_NOTICES.md","THIRD_PARTY_LICENSES.txt"]){copyFileSync(join(root,name),join(root,"apps/web/public",name));}
 }
 console.log(JSON.stringify({...c.stats,routes:c.routes.length,generatedPages:pages.size,mode}));

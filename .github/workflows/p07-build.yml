@@ -57,7 +57,9 @@ jobs:
           npm ls --all
           node scripts/p07_lock_evidence.mjs
       - name: Verify static build
-        run: npm run build
+        run: |
+          npm run build
+          npm run check:types
       - name: Chromium smoke and local network isolation
         run: |
           set -euxo pipefail
