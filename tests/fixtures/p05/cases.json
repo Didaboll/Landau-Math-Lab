@@ -1,0 +1,576 @@
+[
+  {
+    "name": "valid content",
+    "base": "content",
+    "expected": true,
+    "patches": []
+  },
+  {
+    "name": "valid exam",
+    "base": "exam",
+    "expected": true,
+    "patches": []
+  },
+  {
+    "name": "valid progress",
+    "base": "progress",
+    "expected": true,
+    "patches": []
+  },
+  {
+    "name": "valid migration",
+    "base": "migration",
+    "expected": true,
+    "patches": []
+  },
+  {
+    "name": "valid cas_request",
+    "base": "cas_request",
+    "expected": true,
+    "patches": []
+  },
+  {
+    "name": "valid cas_response",
+    "base": "cas_response",
+    "expected": true,
+    "patches": []
+  },
+  {
+    "name": "valid manifest",
+    "base": "manifest",
+    "expected": true,
+    "patches": []
+  },
+  {
+    "name": "unknown schema version",
+    "base": "content",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "schemaVersion"
+        ],
+        "value": 2
+      }
+    ]
+  },
+  {
+    "name": "unknown status",
+    "base": "content",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "chapter",
+          "status"
+        ],
+        "value": "complete"
+      }
+    ]
+  },
+  {
+    "name": "invalid chapter",
+    "base": "content",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "chapter",
+          "id"
+        ],
+        "value": "fake"
+      }
+    ]
+  },
+  {
+    "name": "task category",
+    "base": "content",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "tasks",
+          0,
+          "category"
+        ],
+        "value": "final"
+      }
+    ]
+  },
+  {
+    "name": "missing solution",
+    "base": "content",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "tasks",
+          0,
+          "solution"
+        ],
+        "value": null
+      }
+    ]
+  },
+  {
+    "name": "unknown task field",
+    "base": "content",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "tasks",
+          0,
+          "evil"
+        ],
+        "value": true
+      }
+    ]
+  },
+  {
+    "name": "bad source",
+    "base": "content",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "sources",
+          0,
+          "rights"
+        ],
+        "value": "pirated"
+      }
+    ]
+  },
+  {
+    "name": "bad AST operator",
+    "base": "cas_request",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "input",
+          "op"
+        ],
+        "value": "eval"
+      }
+    ]
+  },
+  {
+    "name": "zero denominator",
+    "base": "cas_request",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "input",
+          "denominator"
+        ],
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "name": "oversize AST limit",
+    "base": "cas_request",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "limits",
+          "maxNodes"
+        ],
+        "value": 5000
+      }
+    ]
+  },
+  {
+    "name": "bad result status",
+    "base": "cas_response",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "status"
+        ],
+        "value": "wrong"
+      }
+    ]
+  },
+  {
+    "name": "negative score",
+    "base": "progress",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "attempts",
+          0,
+          "autoPoints"
+        ],
+        "value": -1
+      }
+    ]
+  },
+  {
+    "name": "threshold below floor",
+    "base": "progress",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "settings",
+          "masteryThreshold"
+        ],
+        "value": 79
+      }
+    ]
+  },
+  {
+    "name": "bad migration enum",
+    "base": "migration",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "rows",
+          0,
+          "disposition"
+        ],
+        "value": "delete"
+      }
+    ]
+  },
+  {
+    "name": "duplicate pool ref",
+    "base": "exam",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "blueprints",
+          0,
+          "pool"
+        ],
+        "value": [
+          {
+            "id": "math:task:ten-12-fixture",
+            "revision": 1
+          },
+          {
+            "id": "math:task:ten-12-fixture",
+            "revision": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "unknown mode",
+    "base": "exam",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "blueprints",
+          0,
+          "mode"
+        ],
+        "value": "oral_auto"
+      }
+    ]
+  },
+  {
+    "name": "path traversal",
+    "base": "manifest",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "files",
+          0,
+          "path"
+        ],
+        "value": "../x"
+      }
+    ]
+  },
+  {
+    "name": "invalid hash",
+    "base": "manifest",
+    "expected": false,
+    "phase": "shape",
+    "patches": [
+      {
+        "path": [
+          "files",
+          0,
+          "sha256"
+        ],
+        "value": "bad"
+      }
+    ]
+  },
+  {
+    "name": "unknown reference",
+    "base": "content",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "tasks",
+          0,
+          "solution",
+          "id"
+        ],
+        "value": "math:solution:absent"
+      }
+    ]
+  },
+  {
+    "name": "proof self cycle",
+    "base": "content",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "elements",
+          0,
+          "dependencies"
+        ],
+        "value": [
+          {
+            "id": "math:element:ten-12-fixture",
+            "revision": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "zero model step",
+    "base": "content",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "models",
+          0,
+          "parameters",
+          0,
+          "step"
+        ],
+        "value": 0
+      }
+    ]
+  },
+  {
+    "name": "out of range model default",
+    "base": "content",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "models",
+          0,
+          "parameters",
+          0,
+          "default"
+        ],
+        "value": 2
+      }
+    ]
+  },
+  {
+    "name": "verification without evidence",
+    "base": "content",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "verification",
+          0,
+          "evidence"
+        ],
+        "value": []
+      }
+    ]
+  },
+  {
+    "name": "stale verification digest",
+    "base": "content",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "verification",
+          0,
+          "subjectHash"
+        ],
+        "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    ]
+  },
+  {
+    "name": "unknown cannot score zero",
+    "base": "progress",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "attempts",
+          0,
+          "autoPoints"
+        ],
+        "value": 0
+      }
+    ]
+  },
+  {
+    "name": "migration split no credit",
+    "base": "migration",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "rows",
+          0,
+          "disposition"
+        ],
+        "value": "split"
+      }
+    ]
+  },
+  {
+    "name": "migration changed grading hash",
+    "base": "migration",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "rows",
+          0,
+          "newGradingHash"
+        ],
+        "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    ]
+  },
+  {
+    "name": "sampling cannot confirm",
+    "base": "cas_response",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "evidence",
+          "kind"
+        ],
+        "value": "numeric_observation"
+      }
+    ]
+  },
+  {
+    "name": "refuted without counterexample",
+    "base": "cas_response",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "status"
+        ],
+        "value": "refuted"
+      }
+    ]
+  },
+  {
+    "name": "impossible exam count",
+    "base": "exam",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "blueprints",
+          0,
+          "count"
+        ],
+        "value": 2
+      }
+    ]
+  },
+  {
+    "name": "mandatory exam hidden hints",
+    "base": "exam",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "blueprints",
+          0,
+          "hints"
+        ],
+        "value": "allowed"
+      }
+    ]
+  },
+  {
+    "name": "manifest accepted exceeds implemented",
+    "base": "manifest",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "counts",
+          "accepted"
+        ],
+        "value": 1
+      }
+    ]
+  },
+  {
+    "name": "unknown chapter syntactically valid",
+    "base": "content",
+    "expected": false,
+    "phase": "semantic",
+    "patches": [
+      {
+        "path": [
+          "chapter",
+          "id"
+        ],
+        "value": "ZZ-99"
+      }
+    ]
+  }
+]

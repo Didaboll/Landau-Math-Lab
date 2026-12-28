@@ -1,0 +1,604 @@
+{
+  "content": {
+    "schemaVersion": 1,
+    "kind": "content",
+    "namespace": "math",
+    "releaseId": "fixture",
+    "registryBlob": "5221b0ffc598afe99b3f0ce8fbf991dd8563b3ab",
+    "chapter": {
+      "id": "TEN-12",
+      "namespace": "math",
+      "revision": 1,
+      "title": "Fixture only",
+      "section": "TEN",
+      "level": "IV",
+      "status": "draft",
+      "registryBlob": "5221b0ffc598afe99b3f0ce8fbf991dd8563b3ab",
+      "subtopics": [
+        {
+          "id": "math:subtopic:ten-12-fixture",
+          "revision": 1
+        }
+      ],
+      "skills": [
+        {
+          "id": "math:skill:ten-12-fixture",
+          "revision": 1
+        }
+      ],
+      "related": [],
+      "next": [],
+      "external": [],
+      "summary": "Synthetic, not a curriculum chapter",
+      "exceptions": []
+    },
+    "subtopics": [
+      {
+        "id": "math:subtopic:ten-12-fixture",
+        "revision": 1,
+        "chapter": "TEN-12",
+        "title": "Fixture",
+        "order": 1,
+        "substantial": true,
+        "skills": [
+          {
+            "id": "math:skill:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "elements": [
+          {
+            "id": "math:element:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "trainingApplicability": "required"
+      }
+    ],
+    "skills": [
+      {
+        "id": "math:skill:ten-12-fixture",
+        "revision": 1,
+        "title": "Fixture skill",
+        "level": "IV",
+        "description": "Synthetic only",
+        "prerequisiteSkills": [],
+        "evidenceKind": "calculation"
+      }
+    ],
+    "external": [],
+    "elements": [
+      {
+        "id": "math:element:ten-12-fixture",
+        "revision": 1,
+        "chapter": "TEN-12",
+        "subtopic": {
+          "id": "math:subtopic:ten-12-fixture",
+          "revision": 1
+        },
+        "kind": "formula",
+        "title": "Fixture",
+        "body": "1=1",
+        "assumptions": {
+          "symbols": [
+            {
+              "name": "x",
+              "set": "real"
+            }
+          ],
+          "predicates": [],
+          "domainText": "Synthetic x∈R",
+          "branch": "real"
+        },
+        "dependencies": [],
+        "proof": {
+          "mode": "full",
+          "steps": [
+            {
+              "id": "s1",
+              "text": "Synthetic only",
+              "reason": "Fixture",
+              "dependencies": []
+            }
+          ],
+          "external": [],
+          "alternative": []
+        },
+        "skills": [
+          {
+            "id": "math:skill:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "sources": [
+          {
+            "id": "math:source:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ],
+    "physics": [],
+    "tasks": [
+      {
+        "id": "math:task:ten-12-fixture",
+        "revision": 1,
+        "chapter": "TEN-12",
+        "subtopic": {
+          "id": "math:subtopic:ten-12-fixture",
+          "revision": 1
+        },
+        "title": "Fixture",
+        "category": "numeric",
+        "format": "numeric",
+        "level": "IV",
+        "skills": [
+          {
+            "id": "math:skill:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "condition": "Synthetic: 1",
+        "assumptions": {
+          "symbols": [
+            {
+              "name": "x",
+              "set": "real"
+            }
+          ],
+          "predicates": [],
+          "domainText": "Synthetic x∈R",
+          "branch": "real"
+        },
+        "answer": {
+          "kind": "numeric",
+          "expected": {
+            "op": "rational",
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "absoluteTolerance": 0,
+          "relativeTolerance": 0
+        },
+        "final": false,
+        "variantOf": null,
+        "solution": {
+          "id": "math:solution:ten-12-fixture",
+          "revision": 1
+        },
+        "sources": [
+          {
+            "id": "math:source:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "gradingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "canonicalization": "landau-c14n-1"
+      }
+    ],
+    "solutions": [
+      {
+        "id": "math:solution:ten-12-fixture",
+        "revision": 1,
+        "task": {
+          "id": "math:task:ten-12-fixture",
+          "revision": 1
+        },
+        "body": "Fixture",
+        "steps": [
+          {
+            "id": "s1",
+            "text": "Synthetic only",
+            "reason": "Fixture",
+            "dependencies": []
+          }
+        ],
+        "hints": [
+          {
+            "order": 1,
+            "text": "Fixture hint"
+          }
+        ],
+        "errors": [
+          {
+            "error": "Fixture",
+            "correction": "Fixture"
+          }
+        ],
+        "rubric": [
+          {
+            "id": "r1",
+            "criterion": "Fixture",
+            "maxPoints": 1,
+            "evidence": "Fixture",
+            "partialCredit": "0 or 1"
+          }
+        ],
+        "alternatives": [],
+        "sources": [
+          {
+            "id": "math:source:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ],
+    "models": [
+      {
+        "id": "math:model:ten-12-fixture",
+        "revision": 1,
+        "modelKey": "fixture",
+        "chapter": "TEN-12",
+        "subtopic": {
+          "id": "math:subtopic:ten-12-fixture",
+          "revision": 1
+        },
+        "title": "Synthetic model",
+        "formula": "y=x",
+        "parameters": [
+          {
+            "id": "x",
+            "label": "x",
+            "min": 0,
+            "max": 1,
+            "step": 0.1,
+            "default": 0.5,
+            "unit": {
+              "symbol": "1",
+              "dimensions": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "scale": "1"
+            }
+          }
+        ],
+        "constraints": [],
+        "axes": [
+          {
+            "label": "x",
+            "unit": {
+              "symbol": "1",
+              "dimensions": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "scale": "1"
+            }
+          }
+        ],
+        "outputs": [
+          "y"
+        ],
+        "specialCases": [
+          "x=0"
+        ],
+        "researchPrompt": "Fixture",
+        "limits": "Fixture",
+        "physicalMeaning": "Fixture",
+        "accessibleAlternative": "Table",
+        "exports": [
+          "csv"
+        ],
+        "controlCases": [
+          {
+            "params": [
+              {
+                "id": "x",
+                "value": 0.5
+              }
+            ],
+            "expected": [
+              {
+                "key": "y",
+                "value": 0.5,
+                "tolerance": 0
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "math:source:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ],
+    "sources": [
+      {
+        "id": "math:source:ten-12-fixture",
+        "revision": 1,
+        "kind": "author",
+        "author": "Synthetic fixture",
+        "title": "Not course content",
+        "rights": "original"
+      }
+    ],
+    "verification": [
+      {
+        "id": "math:verification:element-fixture",
+        "revision": 1,
+        "subject": {
+          "id": "math:element:ten-12-fixture",
+          "revision": 1
+        },
+        "subjectHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "status": "analytical",
+        "evidence": [
+          {
+            "kind": "analytical",
+            "method": "Fixture",
+            "assumptions": "Fixture",
+            "scope": "Fixture",
+            "artifact": "fixture",
+            "reviewer": "Synthetic",
+            "at": "2026-12-28T00:00:00Z",
+            "result": "pass"
+          }
+        ],
+        "independentReview": false,
+        "reviewNote": "Synthetic, not accepted content",
+        "supersedes": null
+      },
+      {
+        "id": "math:verification:task-fixture",
+        "revision": 1,
+        "subject": {
+          "id": "math:task:ten-12-fixture",
+          "revision": 1
+        },
+        "subjectHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "status": "analytical",
+        "evidence": [
+          {
+            "kind": "analytical",
+            "method": "Fixture",
+            "assumptions": "Fixture",
+            "scope": "Fixture",
+            "artifact": "fixture",
+            "reviewer": "Synthetic",
+            "at": "2026-12-28T00:00:00Z",
+            "result": "pass"
+          }
+        ],
+        "independentReview": false,
+        "reviewNote": "Synthetic, not accepted content",
+        "supersedes": null
+      },
+      {
+        "id": "math:verification:solution-fixture",
+        "revision": 1,
+        "subject": {
+          "id": "math:solution:ten-12-fixture",
+          "revision": 1
+        },
+        "subjectHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "status": "analytical",
+        "evidence": [
+          {
+            "kind": "analytical",
+            "method": "Fixture",
+            "assumptions": "Fixture",
+            "scope": "Fixture",
+            "artifact": "fixture",
+            "reviewer": "Synthetic",
+            "at": "2026-12-28T00:00:00Z",
+            "result": "pass"
+          }
+        ],
+        "independentReview": false,
+        "reviewNote": "Synthetic, not accepted content",
+        "supersedes": null
+      }
+    ]
+  },
+  "exam": {
+    "schemaVersion": 1,
+    "kind": "exam_bank",
+    "releaseId": "fixture",
+    "blueprints": [
+      {
+        "id": "math:exam:ten-12-fixture",
+        "revision": 1,
+        "mode": "chapter",
+        "chapters": [
+          "TEN-12"
+        ],
+        "subtopics": [],
+        "levels": [
+          "IV"
+        ],
+        "count": 1,
+        "durationSeconds": 60,
+        "prepSeconds": 0,
+        "tools": [],
+        "hints": "hidden",
+        "solutions": "after_submit",
+        "mandatory": true,
+        "pool": [
+          {
+            "id": "math:task:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "oralFollowups": [],
+        "seed": "fixture"
+      }
+    ]
+  },
+  "progress": {
+    "schemaVersion": 1,
+    "kind": "progress_export",
+    "releaseId": "fixture",
+    "snapshotRevision": 0,
+    "exportedAt": "2026-12-28T00:00:00Z",
+    "attempts": [
+      {
+        "eventId": "synthetic-1",
+        "task": {
+          "id": "math:task:ten-12-fixture",
+          "revision": 1
+        },
+        "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "gradingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "at": "2026-12-28T00:00:00Z",
+        "mode": "training",
+        "input": "1",
+        "autoResult": "unknown",
+        "autoPoints": null,
+        "selfScores": [],
+        "maxPoints": 1,
+        "evidence": []
+      }
+    ],
+    "sessions": [],
+    "diagnostics": [],
+    "visited": [
+      "TEN-12"
+    ],
+    "bookmarks": [],
+    "notes": [],
+    "drafts": [],
+    "errorBank": [],
+    "cards": [],
+    "settings": {
+      "masteryThreshold": 80,
+      "theme": "system"
+    },
+    "legacyHistory": []
+  },
+  "migration": {
+    "schemaVersion": 1,
+    "kind": "migration_map",
+    "sourceReleaseDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "targetReleaseId": "fixture",
+    "canonicalization": "landau-c14n-1",
+    "rows": [
+      {
+        "legacy": {
+          "releaseDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "entityType": "task",
+          "legacyId": "synthetic"
+        },
+        "legacyRevision": "6",
+        "targetIds": [
+          {
+            "id": "math:task:ten-12-fixture",
+            "revision": 1
+          }
+        ],
+        "disposition": "reuse",
+        "equivalence": "exact",
+        "oldContentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "newContentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "oldGradingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "newGradingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reviewer": "Synthetic",
+        "reviewedAt": "2026-12-28T00:00:00Z",
+        "evidence": "Synthetic",
+        "reason": "Synthetic",
+        "progressPolicy": "eligible"
+      }
+    ]
+  },
+  "cas_request": {
+    "schemaVersion": 1,
+    "kind": "cas_request",
+    "protocolVersion": 1,
+    "requestId": "fixture",
+    "operation": "equivalence",
+    "input": {
+      "op": "rational",
+      "numerator": "1",
+      "denominator": "1"
+    },
+    "expected": {
+      "op": "rational",
+      "numerator": "1",
+      "denominator": "1"
+    },
+    "variable": null,
+    "equation": null,
+    "assumptions": {
+      "symbols": [
+        {
+          "name": "x",
+          "set": "real"
+        }
+      ],
+      "predicates": [],
+      "domainText": "Synthetic x∈R",
+      "branch": "real"
+    },
+    "limits": {
+      "maxNodes": 100,
+      "maxDepth": 20,
+      "timeoutMs": 1000,
+      "maxBits": 1024
+    },
+    "seed": "fixture"
+  },
+  "cas_response": {
+    "schemaVersion": 1,
+    "kind": "cas_response",
+    "protocolVersion": 1,
+    "requestId": "fixture",
+    "status": "confirmed",
+    "result": {
+      "op": "rational",
+      "numerator": "1",
+      "denominator": "1"
+    },
+    "evidence": {
+      "kind": "exact_proof",
+      "description": "Fixture",
+      "witness": [],
+      "ruleIds": [
+        "rational-equality"
+      ]
+    },
+    "engineVersion": "fixture",
+    "diagnostics": [],
+    "elapsedMs": 0
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "kind": "release_manifest",
+    "releaseId": "fixture",
+    "curriculumBlob": "5221b0ffc598afe99b3f0ce8fbf991dd8563b3ab",
+    "routesSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "lockSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "appVersion": "fixture",
+    "files": [
+      {
+        "path": "content/fixture.json",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "bytes": 1
+      }
+    ],
+    "counts": {
+      "planned": 436,
+      "draft": 1,
+      "implemented": 0,
+      "accepted": 0
+    },
+    "dataSchemaVersion": 1,
+    "progressSchemaVersion": 1
+  }
+}
