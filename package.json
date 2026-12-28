@@ -17,8 +17,9 @@
     "check:contracts": "node scripts/check_p05_contracts.mjs && python scripts/check_p05_schema.py",
     "prepare:web": "node scripts/prepare_web.mjs --write",
     "dev": "npm run prepare:web && npm run dev --workspace @landau/web",
-    "build": "npm run check:curriculum && npm run prepare:web && npm run build --workspace @landau/web",
+    "build": "npm run check:curriculum && npm run prepare:web && npm run build --workspace @landau/web && npm run check:build",
     "preview": "npm run preview --workspace @landau/web",
-    "sbom": "npm sbom --sbom-format=cyclonedx"
+    "sbom": "npm sbom --sbom-format=cyclonedx",
+    "check:build": "node scripts/check_web_dist.mjs"
   }
 }

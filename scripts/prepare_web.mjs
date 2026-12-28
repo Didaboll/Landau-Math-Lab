@@ -16,7 +16,7 @@ if(mode==="--write"){
  const docs=join(root,"apps/web/src/content/docs");
  function verifyDir(dir,prefix=""){if(!existsSync(dir))return;for(const e of readdirSync(dir,{withFileTypes:true})){const p=prefix+e.name;assert(!e.isSymbolicLink(),"Unexpected symlink "+p);if(e.isDirectory())verifyDir(join(dir,e.name),p+"/");else if(e.isFile()&&/\.(md|mdx)$/.test(p))assert(pages.has(p),"Unexpected authored or stale page: "+p);}}
  verifyDir(docs);
- for(const [p,s] of pages){const dest=join(docs,p);if(existsSync(dest))assert(readFileSync(dest,"utf8").includes("<!-- P07 GENERATED: do not edit; source registry -->"),"Refusing to overwrite authored page "+p);}
+ for(const [p,s] of pages){const dest=join(docs,p);if(existsSync(dest))assert((p.endsWith(".mdx")?readFileSync(dest,"utf8").includes("{/* P07 GENERATED: do not edit; source registry */}"):readFileSync(dest,"utf8").includes("<!-- P07 GENERATED: do not edit; source registry -->")),"Refusing to overwrite authored page "+p);}
  for(const [p,s] of pages){const dest=join(docs,p);mkdirSync(dirname(dest),{recursive:true});writeFileSync(dest,s);}
  const gen=join(root,"apps/web/src/generated");mkdirSync(gen,{recursive:true});
  writeFileSync(join(gen,"sidebar.json"),JSON.stringify([{label:"Обзор",items:[{slug:"math",label:"Программа"},{slug:"routes",label:"Маршруты"},{slug:"status",label:"Состояние"},{slug:"smoke",label:"Проверка компонентов"}]},...c.disciplines.map(d=>({label:d.title,collapsed:true,items:d.chapters.map(r=>({slug:r.slug,label:r.id+" — "+r.title}))}))],null,2));

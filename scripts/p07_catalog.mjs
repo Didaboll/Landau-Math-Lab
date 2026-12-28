@@ -30,8 +30,9 @@ export function buildCatalog(reg,routes,blob,base="/"){
  return {schemaVersion:1,registryBlob:blob,base,stats:{planned:436,accepted:0,topics:6556,edges,disciplines:25},disciplines:[...groups.values()],chapters:[...rows.values()],routes:routeList};
 }
 const marker="<!-- P07 GENERATED: do not edit; source registry -->";
-function esc(s){return String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])).replace(/[\\\[\]_*]/g,"\\$&").replace(/\r?\n/g," ");}
-function front(title){return "---\ntitle: "+JSON.stringify(title)+"\n---\n\n"+marker+"\n\n";}
+const mdxMarker="{/* P07 GENERATED: do not edit; source registry */}";
+function esc(s){return String(s).replace(/[&<>{}]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","{":"&#123;","}":"&#125;"}[c])).replace(/[\\\[\]_*]/g,"\\$&").replace(/\r?\n/g," ");}
+function front(title,mdx=false){return "---\ntitle: "+JSON.stringify(title)+"\n---\n\n"+(mdx?"":marker+"\n\n");}
 function link(row){return "["+esc(row.id+" — "+row.title)+"]("+row.url+")";}
 export function makePages(c){
  const pages=new Map(),byId=new Map(c.chapters.map(r=>[r.id,r]));
@@ -39,9 +40,9 @@ export function makePages(c){
  put("index.md",front("Landau Math Lab 7.0")+"Математическая подготовка к теоретической физике.\n\n**436 запланированных глав · 25 учебных блоков · 12 маршрутов.**\n\nПока это модульная оболочка P07, а не готовый курс. Принятых глав: 0.\n\n[Учебная программа]("+c.base+"math/)\n\n[Маршруты]("+c.base+"routes/)\n\n[Исторический эталон TEN-12]("+c.base+"math/ten-12/)\n");
  put("math/index.md",front("Учебная программа")+c.disciplines.map(d=>"## "+esc(d.title)+"\n\n"+d.chapters.map(r=>"- "+link(r)).join("\n")).join("\n\n")+"\n");
  for(const r of c.chapters)put(r.slug+".md",front(r.id+" — "+r.title)+"**Статус: запланировано. Уровень "+r.level+".**\n\nРаздел: "+esc(r.section)+". Пунктов программы: "+r.topics+".\n\n## Обязательные предпосылки\n\n"+(r.prerequisites.length?r.prerequisites.map(id=>"- "+link(byId.get(id))).join("\n"):"Нет обязательных глав.")+"\n\n## Учебные материалы\n\nТеория, задачи и лаборатории будут добавлены по дорожной карте. Эта страница не является реализованной или принятой главой.\n"+(r.prototype?"\n[Исторический автономный прототип]("+c.base+"legacy/ten-12.html). Прототип не принят по EXT-01; старый CAS и оценки имеют известные недостатки. Не использовать для подтверждения освоения.\n":""));
- put("routes.mdx",front("Учебные маршруты")+"import RoutePicker from '../../components/RoutePicker';\nimport routeCatalog from '../../generated/routes.json';\n\nМаршруты P04 включают обязательные предпосылки. Они не блокируют свободную навигацию.\n\n<RoutePicker client:visible routes={routeCatalog} />\n\n"+c.routes.map(r=>"## "+esc(r.name)+"\n\nГлав с предпосылками: "+r.chapters+".\n\n"+r.order.map(id=>"- "+link(byId.get(id))).join("\n")).join("\n\n")+"\n");
+ put("routes.mdx",front("Учебные маршруты",true)+"import RoutePicker from '../../components/RoutePicker';\nimport routeCatalog from '../../generated/routes.json';\n\n"+mdxMarker+"\n\nМаршруты P04 включают обязательные предпосылки. Они не блокируют свободную навигацию.\n\n<RoutePicker client:visible routes={routeCatalog} />\n\n"+c.routes.map(r=>"## "+esc(r.name)+"\n\nГлав с предпосылками: "+r.chapters+".\n\n"+r.order.map(id=>"- "+link(byId.get(id))).join("\n")).join("\n\n")+"\n");
  put("status.md",front("Состояние платформы")+"P07 — оболочка, без учебного ядра. CAS, лаборатории, экзамены и прогресс будут реализованы отдельно. Phys Lab пока не создан.\n");
- put("smoke.mdx",front("Проверка компонентов")+"import Formula from '../../components/Formula.astro';\nimport IslandProbe from '../../components/IslandProbe';\n\nТехническая демонстрация, не учебная глава.\n\n<Formula tex={"+JSON.stringify("\\int_0^1 x^2\\,dx=\\frac13")+"} />\n\n<IslandProbe client:visible />\n");
+ put("smoke.mdx",front("Проверка компонентов",true)+"import Formula from '../../components/Formula.astro';\nimport IslandProbe from '../../components/IslandProbe';\n\n"+mdxMarker+"\n\nТехническая демонстрация, не учебная глава.\n\n<Formula tex={"+JSON.stringify("\\int_0^1 x^2\\,dx=\\frac13")+"} />\n\n<IslandProbe client:visible />\n");
  assert(pages.size===441,"Page count");return pages;
 }
 export function selfTest(reg,routes,blob){
@@ -64,5 +65,7 @@ export function selfTest(reg,routes,blob){
  run("cycle",()=>{const a=JSON.parse(JSON.stringify(reg));a.chapters[0][6].push(a.chapters[0][0]);reject(()=>buildCatalog(a,routes,blob));});
  run("incomplete route",()=>{const a=JSON.parse(JSON.stringify(routes));a.routes[0].order.pop();a.routes[0].chapters--;reject(()=>buildCatalog(reg,a,blob));});
  run("lazy islands",()=>assert(pages.get("routes.mdx").includes("client:visible")&&pages.get("smoke.mdx").includes("client:visible"),"Hydration"));
+ run("MDX marker after imports",()=>{for(const p of ["routes.mdx","smoke.mdx"]){const s=pages.get(p);assert(s.includes(mdxMarker)&&!s.includes(marker)&&s.indexOf("import ")<s.indexOf(mdxMarker),"Invalid MDX marker");}});
+ run("all base-prefixed links",()=>{const b=makePages(buildCatalog(reg,routes,blob,"/lab/"));for(const s of b.values())for(const m of s.matchAll(/\]\((\/[^)\n]+)\)/g))assert(m[1].startsWith("/lab/"),"Base link "+m[1]);});
  return checks;
 }
