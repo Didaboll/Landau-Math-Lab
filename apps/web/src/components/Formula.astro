@@ -1,0 +1,9 @@
+---
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
+interface Props {tex:string}
+const {tex}=Astro.props;
+if(typeof tex!=='string'||tex.length>16000)throw new Error('Invalid authored formula');
+const rendered=katex.renderToString(tex,{displayMode:true,throwOnError:true,trust:false,strict:'error',maxExpand:1000,maxSize:10,output:'htmlAndMathml'});
+---
+<div class="landau-formula" tabindex="0" role="region" aria-label="Математическая формула"><Fragment set:html={rendered}/></div>

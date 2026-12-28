@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "date": "2026-12-28",
+  "status": "approved",
+  "p07Authorized": true,
+  "approvedObjects": [
+    "program",
+    "methodology",
+    "architecture",
+    "benchmark_plan"
+  ],
+  "userStatement": "Утверждаю учебную программу, методику, архитектуру P05 и план эталона TEN-12. Разрешаю начать P07 по ТЗ EXT-01 и регламенту OPT-01.",
+  "sourceCommit": "8dd7ffceedfbd7e8fcab748276f1ff1b2c0f9773",
+  "approvalPackageBlob": "bafa7f41a208f5dc7c8e2636be0b2655ffb6a691",
+  "registryBlob": "5221b0ffc598afe99b3f0ce8fbf991dd8563b3ab",
+  "acceptedChapters": 0,
+  "note": "Approval of plan, not acceptance of current pilot."
+}

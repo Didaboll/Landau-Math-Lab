@@ -1,0 +1,9 @@
+node_modules/
+apps/web/.astro/
+apps/web/dist/
+apps/web/src/content/docs/
+apps/web/src/generated/
+apps/web/public/legacy/
+.env
+.env.*
+*.local

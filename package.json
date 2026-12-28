@@ -1,0 +1,24 @@
+{
+  "name": "landau-math-lab",
+  "private": true,
+  "version": "7.0.0-alpha.7",
+  "type": "module",
+  "workspaces": [
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=24.0.0 <25",
+    "npm": ">=11"
+  },
+  "scripts": {
+    "check:catalog": "node scripts/prepare_web.mjs --check",
+    "test": "node scripts/prepare_web.mjs --self-test",
+    "check:curriculum": "node scripts/validate_curriculum.mjs --check && node scripts/validate_routes.mjs --check",
+    "check:contracts": "node scripts/check_p05_contracts.mjs && python scripts/check_p05_schema.py",
+    "prepare:web": "node scripts/prepare_web.mjs --write",
+    "dev": "npm run prepare:web && npm run dev --workspace @landau/web",
+    "build": "npm run check:curriculum && npm run prepare:web && npm run build --workspace @landau/web",
+    "preview": "npm run preview --workspace @landau/web",
+    "sbom": "npm sbom --sbom-format=cyclonedx"
+  }
+}

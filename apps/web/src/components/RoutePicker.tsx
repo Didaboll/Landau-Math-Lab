@@ -1,0 +1,3 @@
+import {useState} from 'react';
+type Route={id:string;name:string;chapters:number;links:{id:string;url:string}[]};
+export default function RoutePicker({routes}:{routes:Route[]}){const [selected,setSelected]=useState(routes[0]?.id||'');const r=routes.find(x=>x.id===selected);return <section aria-label="Выбор учебного маршрута"><label htmlFor="p07-route">Маршрут</label>{' '}<select id="p07-route" value={selected} onChange={e=>setSelected(e.target.value)}>{routes.map(x=><option key={x.id} value={x.id}>{x.name}</option>)}</select>{r&&<p aria-live="polite">{r.chapters} глав. {r.links[0]&&<a href={r.links[0].url}>Первая глава: {r.links[0].id}</a>}</p>}</section>}
