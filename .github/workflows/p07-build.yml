@@ -20,7 +20,7 @@ concurrency:
 jobs:
   verify:
     if: github.event.repository.private == false
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 18
     env:
       CI: 'true'
@@ -48,6 +48,7 @@ jobs:
           python -m pip install --disable-pip-version-check jsonschema==4.25.1 playwright==1.58.0
           npm run check:contracts
       - name: Resolve and install dependencies
+        id: deps
         run: |
           set -euxo pipefail
           if [ ! -f package-lock.json ]; then
@@ -65,6 +66,7 @@ jobs:
           python -m playwright install --with-deps chromium
           python scripts/p07_browser.py
       - name: Inspect dependency inventory
+        if: ${{ !cancelled() && steps.deps.outcome == 'success' }}
         run: |
           set -euxo pipefail
           npm sbom --sbom-format=cyclonedx > "$RUNNER_TEMP/p07-sbom.json"
