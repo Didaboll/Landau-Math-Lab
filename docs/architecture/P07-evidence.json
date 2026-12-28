@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "date": "2026-12-28",
+  "testedCommit": "4317979a44d292a43413253c68da0a239d9506b8",
+  "workflowRun": 52325155037,
+  "job": 161829624785,
+  "workflowConclusion": "success",
+  "environment": {
+    "runner": "ubuntu-24.04",
+    "node": "24.22.3",
+    "npm": "11.19.1",
+    "chromium": "145.0.7632.6"
+  },
+  "tests": {
+    "curriculum": 13,
+    "routes": 17,
+    "catalog": 19,
+    "contractFixtures": 40,
+    "standardJSONSchema": 40,
+    "npmCi": true,
+    "npmLs": true,
+    "svgo": true,
+    "astroSingleton": "7.5.3",
+    "staticPages": 441,
+    "httpChapterRoutes": 436,
+    "browser": {
+      "P07_BROWSER": "passed",
+      "engine": "145.0.7632.6",
+      "layouts": 35,
+      "routeOptions": 12,
+      "formula": true,
+      "island": true,
+      "themes": 2,
+      "search": true,
+      "externalRequests": 0
+    },
+    "themePersistence": true,
+    "legacyPreserved": true
+  },
+  "security": {
+    "npmAuditVulnerabilities": 0,
+    "lockSha256": "10258d5ce81ee39f0fb3f63d97e0944ba48601b9c7a50922911bca08855d9e2a"
+  },
+  "sbom": {
+    "components": 321,
+    "sha256": "c68e848019ac36fcba7afc6112eee2e3dc4596e3f433d8476e914f0eb1f5e3c0",
+    "scope": "npm SBOM of installed Linux tree; generated in CI dist; component projection retained"
+  },
+  "notices": {
+    "P07_NOTICES": 326,
+    "uniqueTexts": 135,
+    "sha256": "1612fee3893cf379009a524f00779a9de971195b293e59d53a093928a1bb26dd",
+    "missingNotice": [
+      [
+        "@astrojs/compiler-binding-linux-x64-gnu",
+        "0.6.0",
+        "MIT"
+      ],
+      [
+        "@bruits/satteri-linux-x64-gnu",
+        "0.11.7",
+        "MIT"
+      ],
+      [
+        "@bruits/satteri-linux-x64-gnu",
+        "0.11.7",
+        "MIT"
+      ],
+      [
+        "@bruits/satteri-linux-x64-gnu",
+        "0.10.5",
+        "MIT"
+      ],
+      [
+        "@img/sharp-libvips-linux-x64",
+        "1.3.5",
+        "LGPL-3.0-or-later"
+      ],
+      [
+        "@lit-labs/ssr-dom-shim",
+        "1.6.0",
+        "BSD-3-Clause"
+      ],
+      [
+        "@pagefind/default-ui",
+        "1.6.0",
+        "MIT"
+      ],
+      [
+        "@pagefind/linux-x64",
+        "1.6.0",
+        "MIT"
+      ],
+      [
+        "@rolldown/binding-linux-x64-gnu",
+        "1.5.1",
+        "MIT"
+      ],
+      [
+        "am-i-vibing",
+        "0.5.0",
+        "MIT"
+      ],
+      [
+        "@bruits/satteri-linux-x64-gnu",
+        "0.11.7",
+        "MIT"
+      ],
+      [
+        "boolbase",
+        "1.0.0",
+        "ISC"
+      ],
+      [
+        "pagefind",
+        "1.6.0",
+        "MIT"
+      ],
+      [
+        "piccolore",
+        "0.1.3",
+        "ISC"
+      ],
+      [
+        "process-ancestry",
+        "0.1.0",
+        "MIT"
+      ]
+    ],
+    "undeclared": [],
+    "scope": "generated top-level notice collection in runner dist; 15 installed path entries lacked detected top-level text, not proof of missing license or legal clearance; asset and legacy notices pending"
+  },
+  "status": "functional_ci_passed_license_review_pending",
+  "notTested": [
+    "full redistribution rights audit of bundled assets and legacy",
+    "Firefox/Safari",
+    "formal performance gates",
+    "full production schema/learning engine validation"
+  ],
+  "next": "P07 license notice review; P08 not started"
+}
