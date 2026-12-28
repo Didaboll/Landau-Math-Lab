@@ -328,8 +328,14 @@
     {
       "chapter": "PR-12",
       "reference": "MEAS-07",
-      "classification": "recommended_or_external",
-      "reason": "Доминирование и предельные операции — общие мерные теоремы; через PR-10/11 или внешнюю формулировку проверять нужные гипотезы."
+      "classification": "transitive",
+      "reason": "Общие мерные предельные теоремы достигаются через PR-10→MEAS-09→MEAS-07; отдельное ребро не нужно.",
+      "existing_path": [
+        "PR-12",
+        "PR-10",
+        "MEAS-09",
+        "MEAS-07"
+      ]
     },
     {
       "chapter": "CV-11",
@@ -765,6 +771,26 @@
     "fixture_scope": "registry-derived Markdown fixtures, identical parsed fields; not a local checkout",
     "independent_topological_sort": "Kahn",
     "local_cli": "not run: GitHub DNS unavailable from container",
-    "math_review": "targeted proof-dependency review; not exhaustive proof verification"
+    "math_review": "targeted proof-dependency review; not exhaustive proof verification",
+    "route_pure_tests": [
+      "published route roundtrip",
+      "deterministic rebuild",
+      "full topological order",
+      "all route closures and order",
+      "unknown route target",
+      "missing prerequisite",
+      "cycle",
+      "duplicate vertex",
+      "unknown level",
+      "stale source blob",
+      "incomplete closure",
+      "reversed route order",
+      "mandatory bridge decision omitted",
+      "decision cycle witness rejected",
+      "diagnostic no implicit credit",
+      "diagnostic all verified",
+      "diagnostic unknown competency"
+    ],
+    "route_scope": "actual registry JSON and decisions; CLI not run"
   }
 }
