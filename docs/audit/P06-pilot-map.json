@@ -1,0 +1,862 @@
+{
+  "schema": 1,
+  "sourceCommit": "5cf6de52282d5313aeadcf5b6c9cb54004cfadfa",
+  "status": "review_draft_not_accepted",
+  "sourceBlobs": {
+    "content/theory.js": "8661f19d62ca353a81cd08e3e5d728b5f9c5f72a",
+    "content/tasks.js": "9ef92b74f61d503f81aa621e10c9b8b733bf50ae",
+    "src/labs.js": "cbc9e0f4a0eca9dc23fc96ad5a332c08670f306d"
+  },
+  "primarySlot": "TEN-12",
+  "policy": "Proposed one primary owner per legacy element, related links not additional copies; preserve original IDs/provenance, no progress eligibility. Categories provisional, not count targets for accepted chapters.",
+  "sections": [
+    {
+      "legacyId": "basis",
+      "title": "1. Координаты, касательное пространство и базис",
+      "primary": "TEN-07",
+      "related": [
+        "TEN-08",
+        "DG-04"
+      ],
+      "review": "Карты, базис и координатное/ортонормированное различие; краткий prerequisite link TEN-12, не переписывать.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "moving",
+      "title": "2. Почему обычная производная компонент неверна",
+      "primary": "TEN-11",
+      "related": [
+        "TEN-07",
+        "VA-06"
+      ],
+      "review": "Производная подвижного базиса в полноразмерной евклидовой карте; в вложенной поверхности нужна проекция.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "connection",
+      "title": "3. Связность как математическая операция",
+      "primary": "TEN-11",
+      "related": [
+        "TEN-12",
+        "DG-12"
+      ],
+      "review": "Аксиомы и локальная формула, общие связности в расслоениях DG-12; скалярная часть ссылка в TEN-12.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "transform",
+      "title": "4. Закон преобразования коэффициентов",
+      "primary": "TEN-11",
+      "related": [
+        "TEN-12",
+        "TEN-03"
+      ],
+      "review": "Закон Γ и тензорность разности; использовать при доказательстве преобразования ∇T.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "dual",
+      "title": "5. Ковекторы, тензоры и свёртка",
+      "primary": "TEN-12",
+      "related": [
+        "TEN-04",
+        "TEN-13",
+        "DG-09"
+      ],
+      "review": "Ядро: двойственная связность, смешанный тензор, свёртка, Hess; расширить до всей программы 16 пунктов.",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "metric",
+      "title": "6. Метрика, совместимость и кручение",
+      "primary": "TEN-13",
+      "related": [
+        "TEN-08",
+        "TEN-12"
+      ],
+      "review": "Метрика и ∇g как неметричность TEN-12; кручение и независимость условий TEN-13.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "levi",
+      "title": "7. Теорема Леви–Чивиты: полный вывод",
+      "primary": "TEN-13",
+      "related": [
+        "TEN-11",
+        "DG-13"
+      ],
+      "review": "Координатное существование и единственность; дополнить Козюлем и общей формой.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "transport",
+      "title": "8. Параллельный перенос",
+      "primary": "TEN-14",
+      "related": [
+        "DG-12",
+        "ODE-08"
+      ],
+      "review": "Линейная система и метрика; добавить склейку карт и обратимость переноса.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "geodesic",
+      "title": "9. Геодезические и вариационный принцип",
+      "primary": "TEN-15",
+      "related": [
+        "CV-02",
+        "DG-14",
+        "AM-04"
+      ],
+      "review": "Аффинность, вариация и условие t'≠0; не смешивать стационарность и минимум.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "curvature",
+      "title": "10. Кривизна и голономия",
+      "primary": "TEN-16",
+      "related": [
+        "TEN-14",
+        "TEN-17",
+        "DG-19"
+      ],
+      "review": "R и знак, K метрики вращения; широту перенести в TEN-14, симметрии/Риччи — TEN-17.",
+      "disposition": "split_or_relocate"
+    },
+    {
+      "legacyId": "physics",
+      "title": "11. Математическая модель свободного движения и ОТО",
+      "primary": "TEN-18",
+      "related": [
+        "AM-04",
+        "AM-07",
+        "TEN-15",
+        "DG-18",
+        "DG-21"
+      ],
+      "review": "Ньютоновская модель, сферическая связь и слабое поле ОТО. Разделить физические допущения, ambient/tangent и скорость; новое приложение TEN-12 — div/градиент деформаций.",
+      "disposition": "split_or_relocate"
+    }
+  ],
+  "tasks": [
+    {
+      "legacyId": "cov-001",
+      "legacySection": "basis",
+      "primary": "TEN-08",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 1,
+      "legacyFinal": false,
+      "review": "148=4+144; длина координатного eθ=r.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-002",
+      "legacySection": "basis",
+      "primary": "TEN-08",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "r²v², r>0; область карты.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-003",
+      "legacySection": "basis",
+      "primary": "TEN-07",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "V'=J⁻¹V; гладкий обратный переход.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-004",
+      "legacySection": "moving",
+      "primary": "TEN-11",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 1,
+      "legacyFinal": false,
+      "review": "−4; плоская полярная связность, r>0.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-005",
+      "legacySection": "moving",
+      "primary": "TEN-11",
+      "proposedCategory": "theory",
+      "legacyFormat": "choice",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "Ключ 0 верен; зависимость базиса, не силы.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-006",
+      "legacySection": "moving",
+      "primary": "TEN-11",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "sinθ, cosθ/r; обе производные сокращаются.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-007",
+      "legacySection": "connection",
+      "primary": "TEN-11",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "2(2+3)=10.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-008",
+      "legacySection": "connection",
+      "primary": "TEN-11",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "3x³+cx⁴.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-009",
+      "legacySection": "connection",
+      "primary": "TEN-11",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "Аксиомы проверены локально; не глобальная склейка.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-010",
+      "legacySection": "transform",
+      "primary": "TEN-11",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "2/u=1/2.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-011",
+      "legacySection": "transform",
+      "primary": "TEN-11",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "(n−1)/u; u>0, n≠0; CAS только r/u positive не вся область.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-012",
+      "legacySection": "transform",
+      "primary": "TEN-11",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "C∞-билинейность разности; локальность.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-013",
+      "legacySection": "dual",
+      "primary": "TEN-12",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "Hθθ=r²=9 для плоской LC; условие явно назвать.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-014",
+      "legacySection": "dual",
+      "primary": "TEN-12",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "Hθθ=3r³ при r>0, LC.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-015",
+      "legacySection": "dual",
+      "primary": "TEN-12",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "Правильные знаки смешанного тензора; доказать тензорность и единственность продолжения.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-016",
+      "legacySection": "metric",
+      "primary": "TEN-08",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 1,
+      "legacyFinal": false,
+      "review": "1+9·4=37.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-017",
+      "legacySection": "metric",
+      "primary": "TEN-13",
+      "proposedCategory": "theory",
+      "legacyFormat": "choice",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "Ключ 0: torsion-free; не flatness.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-018",
+      "legacySection": "metric",
+      "primary": "TEN-13",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "J skew, T(ex,ey)=−ex.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-019",
+      "legacySection": "levi",
+      "primary": "TEN-13",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "−ff'=-16.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-020",
+      "legacySection": "levi",
+      "primary": "TEN-13",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "−2a²r³.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-021",
+      "legacySection": "levi",
+      "primary": "TEN-13",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "Циклические три уравнения, невырожденность; дополнить рубрику.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-022",
+      "legacySection": "transport",
+      "primary": "TEN-14",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 1,
+      "legacyFinal": false,
+      "review": "−1/5 при π/2; плоская LC.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-023",
+      "legacySection": "transport",
+      "primary": "TEN-14",
+      "proposedCategory": "theory",
+      "legacyFormat": "choice",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "Ключ 0: скалярное произведение; оба поля параллельны.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-024",
+      "legacySection": "transport",
+      "primary": "TEN-14",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "P'=Q,Q'=−P; сохранение A²+B².",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-025",
+      "legacySection": "geodesic",
+      "primary": "TEN-15",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "36/27=4/3.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-026",
+      "legacySection": "geodesic",
+      "primary": "TEN-15",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "−bv/r², локальная угловая карта.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-027",
+      "legacySection": "geodesic",
+      "primary": "TEN-15",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "Условие t'≠0 есть в решении, отсутствует в условии; для обратного утверждения регулярность.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-028",
+      "legacySection": "curvature",
+      "primary": "TEN-16",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "1/16.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-029",
+      "legacySection": "curvature",
+      "primary": "TEN-16",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "−2/r².",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-030",
+      "legacySection": "curvature",
+      "primary": "TEN-14",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": false,
+      "review": "−2πcosχ mod 2π; уточнить e_r меридиональный, 0<χ<π и ориентацию.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-031",
+      "legacySection": "physics",
+      "primary": "TEN-15",
+      "proposedCategory": "physics",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "mv²/R=24 Н, отсутствие иных сил.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-032",
+      "legacySection": "physics",
+      "primary": "TEN-18",
+      "proposedCategory": "physics",
+      "legacyFormat": "symbolic",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "−GM/r², r>0, радиальная компонента в ортонормированном евклидовом базисе.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-033",
+      "legacySection": "physics",
+      "primary": "AM-07",
+      "proposedCategory": "physics",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "Оба уравнения и mr²θdot; eθ координатный, полноразмерная карта.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-034",
+      "legacySection": "basis",
+      "primary": "TEN-11",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Gram det=u², Γ^v_uv=1/u, ∇V=0; links TEN-07/08.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-035",
+      "legacySection": "transform",
+      "primary": "TEN-11",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Γ=2/u, g=9u⁴, u=(at+b)^(1/3); часть геодезической ссылка TEN-15.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-036",
+      "legacySection": "dual",
+      "primary": "TEN-12",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Все H и trace=(n²−k²)r^(n−2)cos(kθ); harmonic iff n²=k² на открытой карте; k∈Z для глобальной периодичности.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-037",
+      "legacySection": "metric",
+      "primary": "TEN-13",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Два контрпримера независимости условий; частично повторяет cov-018, не считать новым независимым методом автоматически.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-038",
+      "legacySection": "levi",
+      "primary": "TEN-13",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Цепочка симметрии/кососимметрии C верна.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-039",
+      "legacySection": "transport",
+      "primary": "TEN-14",
+      "proposedCategory": "research",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Ортогональная матрица, f'(b)∈Z при периодическом θ; указать единицы и замкнутость пути.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-040",
+      "legacySection": "geodesic",
+      "primary": "TEN-15",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Первый интеграл ℓ и E, rdot²=2E−ℓ²/f²; f>0, регулярная точка поворота; круговая при f'=0.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-041",
+      "legacySection": "curvature",
+      "primary": "TEN-16",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "K=−1/R²; локальный предел r/R→0 не плоская кривизна при фиксированном R.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-042",
+      "legacySection": "curvature",
+      "primary": "TEN-16",
+      "proposedCategory": "research",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Решения sin/r/sinh, f>0 интервалы; общая гладкость полюса требует дополнительных условий, для этих решений и θ period 2π проверяется.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-043",
+      "legacySection": "physics",
+      "primary": "TEN-15",
+      "proposedCategory": "physics",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Уравнения и интегралы, большой круг при v≠0, постоянная при v=0; 0<χ<π для координат.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-044",
+      "legacySection": "physics",
+      "primary": "TEN-18",
+      "proposedCategory": "physics",
+      "legacyFormat": "written",
+      "legacyLevel": 4,
+      "legacyFinal": true,
+      "review": "Γ^i00≈∂iΦ/c²; a≈−∇Φ; статическое слабое поле, медленная massive probe; время координатное vs proper.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-045",
+      "legacySection": "geodesic",
+      "primary": "TEN-15",
+      "proposedCategory": "research",
+      "legacyFormat": "written",
+      "legacyLevel": 5,
+      "legacyFinal": true,
+      "review": "ℓ≠0, f'=0, линейная радиальная устойчивость при f''<0, не общая нелинейная орбитальная устойчивость.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-046",
+      "legacySection": "basis",
+      "primary": "TEN-08",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 2,
+      "legacyFinal": false,
+      "review": "det [[4,2],[2,10]]=36.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-047",
+      "legacySection": "curvature",
+      "primary": "TEN-14",
+      "proposedCategory": "numeric",
+      "legacyFormat": "numeric",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "−120° в заданном интервале.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-048",
+      "legacySection": "levi",
+      "primary": "TEN-13",
+      "proposedCategory": "symbolic",
+      "legacyFormat": "choice",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "Ключ 0: −ae^(2ar), a→0 cylinder; решение верно.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    },
+    {
+      "legacyId": "cov-049",
+      "legacySection": "transform",
+      "primary": "TEN-11",
+      "proposedCategory": "proof_error_counterexample",
+      "legacyFormat": "written",
+      "legacyLevel": 3,
+      "legacyFinal": false,
+      "review": "Γ не тензор, rddot=(1+t²)^−3/2; пример верен.",
+      "status": "needs_review",
+      "disposition": "revise",
+      "progressPolicy": "history_only_pending_mapping"
+    }
+  ],
+  "models": [
+    {
+      "legacyId": "basis",
+      "primary": "TEN-07",
+      "formula": "e_r=(\\cos\\theta,\\sin\\theta),\\quad e_\\theta=r(-\\sin\\theta,\\cos\\theta)",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "cancel",
+      "primary": "TEN-11",
+      "formula": "\\partial_\\theta V^r=-\\sin\\theta,\\quad \\Gamma^r{}_{\\theta\\theta}V^\\theta=\\sin\\theta",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "transform",
+      "primary": "TEN-11",
+      "formula": "\\Gamma^u{}_{uu}=\\frac{x''(u)}{x'(u)}=\\frac{n-1}{u}",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "hessian",
+      "primary": "TEN-12",
+      "formula": "H_{rr}=(p-1)r^{p-2},\\quad H_{\\theta\\theta}/r^2=r^{p-2}",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "torsion",
+      "primary": "TEN-13",
+      "formula": "\\nabla_XY=D_XY+\\lambda\\,dx(X)JY,\\quad T(e_x,e_y)=-\\lambda e_x",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "metric",
+      "primary": "TEN-13",
+      "formula": "\\Gamma^r{}_{\\theta\\theta}=-ff',\\quad \\Gamma^\\theta{}_{r\\theta}=f'/f,\\quad K=-f''/f",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "transport",
+      "primary": "TEN-14",
+      "formula": "V^r=\\cos(\\alpha-\\theta),\\quad bV^\\theta=\\sin(\\alpha-\\theta)",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "geodesic",
+      "primary": "TEN-15",
+      "formula": "\\ddot r=\\frac{b^2v^2}{r^3}=r\\dot\\theta^2",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "sphere",
+      "primary": "TEN-14",
+      "formula": "A=\\cos(\\varphi\\cos\\chi),\\quad B=-\\sin(\\varphi\\cos\\chi)",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    },
+    {
+      "legacyId": "greatcircle",
+      "primary": "TEN-15",
+      "formula": "\\mathbf R(t)=R(\\cos s,\\cos\\beta\\sin s,\\sin\\beta\\sin s),\\quad s=vt/R",
+      "review": "Модельный вывод/перенос требует revision-bound проверки и доступной альтернативы.",
+      "status": "needs_review",
+      "disposition": "revise"
+    }
+  ]
+}
