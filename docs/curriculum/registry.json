@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":348,"edges":1164,"detailed":348,"pending":0,"not_outlined":88,"topics":5086},
+  "stats": {"vertices":362,"edges":1212,"detailed":353,"pending":9,"not_outlined":74,"topics":5166},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -25,7 +25,7 @@
     {"code":"TEN","name":"Тензорный анализ","count":18,"source":"docs/curriculum/TEN.md","blob":"dcef438878ba1a09fae89b61bb26db5be42fbfc7","detailed":18,"pending":0,"not_outlined":0},
     {"code":"DG","name":"Дифференциальная геометрия","count":22,"source":"docs/curriculum/DG.md","blob":"54d6a16f9df2f5b145611c14a4f2b37260f12aba","detailed":22,"pending":0,"not_outlined":0},
     {"code":"LIE","name":"Теория групп и алгебр Ли","count":16,"source":"docs/curriculum/LIE.md","blob":"956b5ea41a17d1acd3db1d0bbdcfe62e6aa0ed2a","detailed":16,"pending":0,"not_outlined":0},
-    {"code":"REP","name":"Теория представлений","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
+    {"code":"REP","name":"Теория представлений","count":14,"source":"docs/curriculum/REP.md","blob":"310b32f1eddd8bc4ffae31009bf166c2382aecef","detailed":5,"pending":9,"not_outlined":0},
     {"code":"SP","name":"Стохастические процессы","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
     {"code":"MP","name":"Математическая физика","count":24,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":24},
     {"code":"AT","name":"Алгебраическая топология","count":18,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":18},
@@ -380,7 +380,21 @@
     ["LIE-13","SU(2), кватернионы и двойное накрытие SO(3)","LIE-E","IV","outline_detailed",16,["LIE-12","TOP-15","LA-15","TOP-16"],""],
     ["LIE-14","SU(3), классические компактные группы и максимальные торы","LIE-E","IV","outline_detailed",17,["LIE-11","LIE-13","LA-19","DG-10","MEAS-09"],""],
     ["LIE-15","Группа Лоренца, её алгебра и накрытие SL(2,C)","LIE-F","IV","outline_detailed",17,["LIE-13","DG-21","AM-24","LIE-10","LA-19"],""],
-    ["LIE-16","Полупрямые произведения, группы пространства-времени и симметрии физики","LIE-F","IV","outline_detailed",17,["LIE-08","LIE-15","LIE-14","AM-19","AA-07","AM-06"],""]
+    ["LIE-16","Полупрямые произведения, группы пространства-времени и симметрии физики","LIE-F","IV","outline_detailed",17,["LIE-08","LIE-15","LIE-14","AM-19","AA-07","AM-06"],""],
+    ["REP-01","Представления групп, алгебр и морфизмы","REP-A","III","outline_detailed",16,["AA-05","AA-18","AA-13","LA-06"],""],
+    ["REP-02","Неприводимость, полная приводимость и лемма Шура","REP-A","III","outline_detailed",16,["REP-01","LA-15","AA-03"],""],
+    ["REP-03","Характеры, ортогональность и регулярное представление","REP-A","IV","outline_detailed",16,["REP-02","TEN-04"],""],
+    ["REP-04","Тензорные операции, ограничение и индуцирование представлений","REP-B","IV","outline_detailed",16,["REP-03","TEN-02","TEN-05","TEN-06","AA-04"],""],
+    ["REP-05","Представления симметрических групп и симметрии тензоров","REP-B","IV","outline_detailed",16,["REP-04","AA-02"],""],
+    ["REP-06","Представления алгебр Ли и универсальная обёртывающая алгебра","REP-C","IV","outline_pending",0,["REP-01","LIE-03","LIE-06","LIE-07"],""],
+    ["REP-07","Представления sl₂ и классификация конечномерных модулей","REP-C","IV","outline_pending",0,["REP-06","LA-14","LA-18"],""],
+    ["REP-08","Старшие веса, операторы Казимира и формула Вейля","REP-C","IV","outline_pending",0,["REP-07","LIE-11","LIE-10"],""],
+    ["REP-09","Унитарные представления компактных групп и теорема Питера–Вейля","REP-D","IV","outline_pending",0,["REP-03","REP-06","LIE-14","FA-04","FA-13","MEAS-11"],""],
+    ["REP-10","Представления SU(2) и SO(3), угловой момент","REP-D","IV","outline_pending",0,["REP-07","REP-09","LIE-13"],""],
+    ["REP-11","Сложение угловых моментов и коэффициенты Клебша–Гордана","REP-D","IV","outline_pending",0,["REP-10","REP-04"],""],
+    ["REP-12","Представления SU(3) и классических групп","REP-D","IV","outline_pending",0,["REP-08","REP-04","LIE-14"],""],
+    ["REP-13","Унитарные и проективные представления в квантовой механике","REP-E","IV","outline_pending",0,["REP-11","REP-09","SPEC-12","AM-06","LIE-16"],""],
+    ["REP-14","Лоренцевы и пуанкаре-инвариантные представления","REP-E","IV","outline_pending",0,["REP-13","REP-12","LIE-15"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
