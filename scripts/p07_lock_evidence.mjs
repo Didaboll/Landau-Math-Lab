@@ -3,6 +3,9 @@ import {readFileSync} from "node:fs";
 import {createHash} from "node:crypto";
 const raw=readFileSync("package-lock.json","utf8");
 const doc=JSON.parse(raw);
+const astro=Object.entries(doc.packages||{}).filter(([p,v])=>/(^|\/)node_modules\/astro$/.test(p)&&!v.link);
+if(astro.length!==1||astro[0][1].version!==doc.packages["apps/web"].dependencies.astro)throw Error("Multiple Astro installations: "+JSON.stringify(astro.map(([p,v])=>[p,v.version])));
+console.log("P07_ASTRO_SINGLETON "+astro[0][1].version);
 for(const [path,p] of Object.entries(doc.packages||{})){
   if(p.resolved&&/^https?:/.test(p.resolved)){
     const u=new URL(p.resolved);
