@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":332,"edges":1095,"detailed":324,"pending":8,"not_outlined":104,"topics":4690},
+  "stats": {"vertices":332,"edges":1101,"detailed":332,"pending":0,"not_outlined":104,"topics":4825},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -23,7 +23,7 @@
     {"code":"DIST","name":"Обобщённые функции","count":10,"source":"docs/curriculum/DIST.md","blob":"52f5c8f42ed4faf42964d7e09060f8c354be7782","detailed":10,"pending":0,"not_outlined":0},
     {"code":"SPEC","name":"Спектральная теория","count":12,"source":"docs/curriculum/SPEC.md","blob":"fb5f2276c3765ce096ffa670ad03793816ff01c2","detailed":12,"pending":0,"not_outlined":0},
     {"code":"TEN","name":"Тензорный анализ","count":18,"source":"docs/curriculum/TEN.md","blob":"dcef438878ba1a09fae89b61bb26db5be42fbfc7","detailed":18,"pending":0,"not_outlined":0},
-    {"code":"DG","name":"Дифференциальная геометрия","count":22,"source":"docs/curriculum/DG.md","blob":"323fca0618271fcdec2f11f35c1bdf6059d6c149","detailed":14,"pending":8,"not_outlined":0},
+    {"code":"DG","name":"Дифференциальная геометрия","count":22,"source":"docs/curriculum/DG.md","blob":"54d6a16f9df2f5b145611c14a4f2b37260f12aba","detailed":22,"pending":0,"not_outlined":0},
     {"code":"LIE","name":"Теория групп и алгебр Ли","count":16,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":16},
     {"code":"REP","name":"Теория представлений","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
     {"code":"SP","name":"Стохастические процессы","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
@@ -357,14 +357,14 @@
     ["DG-12","Связности в расслоениях, кривизна и параллельный перенос","DG-D","IV","outline_detailed",16,["DG-07","DG-09","TEN-11","TEN-14","TEN-16","DG-06","TOP-14"],""],
     ["DG-13","Римановы метрики, расстояние и локальные изометрии","DG-D","IV","outline_detailed",16,["DG-12","DG-10","TEN-08","TEN-13","TOP-09","TEN-09"],""],
     ["DG-14","Геодезический поток, экспоненциальное отображение и нормальные окрестности","DG-D","IV","outline_detailed",16,["DG-13","TEN-15","ODE-06"],""],
-    ["DG-15","Полнота и теорема Хопфа–Ринова","DG-E","IV","outline_pending",0,["DG-14","TOP-08","TOP-09"],""],
-    ["DG-16","Вариации геодезических, поля Якоби и разрезное множество","DG-E","IV","outline_pending",0,["DG-14","DG-15","TEN-18","CV-08"],""],
-    ["DG-17","Сравнение кривизны и глобальная риманова геометрия","DG-E","IV","outline_pending",0,["DG-16","TEN-17","TOP-15"],""],
-    ["DG-18","Геометрия изометрических погружений и вторые фундаментальные формы","DG-F","IV","outline_pending",0,["DG-13","DG-12","TEN-17"],""],
-    ["DG-19","Внутренняя и внешняя геометрия кривых и поверхностей","DG-F","IV","outline_pending",0,["DG-18","DG-14","AG-08"],""],
-    ["DG-20","Теорема Гаусса–Бонне и геометрия ориентированных поверхностей","DG-F","IV","outline_pending",0,["DG-19","DG-11","TOP-20"],""],
-    ["DG-21","Псевдориманова и лоренцева геометрия","DG-G","IV","outline_pending",0,["DG-14","DG-16","TEN-18","AM-24"],""],
-    ["DG-22","Глобальные дифференциальные операторы и геометрические модели поля","DG-G","IV","outline_pending",0,["DG-11","DG-13","DG-20","DG-21","FA-16","SPEC-08"],""]
+    ["DG-15","Полнота и теорема Хопфа–Ринова","DG-E","IV","outline_detailed",16,["DG-14","TOP-08","TOP-09","ODE-06"],""],
+    ["DG-16","Вариации геодезических, поля Якоби и разрезное множество","DG-E","IV","outline_detailed",17,["DG-14","DG-15","TEN-18","CV-08"],""],
+    ["DG-17","Сравнение кривизны и глобальная риманова геометрия","DG-E","IV","outline_detailed",17,["DG-16","TEN-17","TOP-15","TOP-14"],""],
+    ["DG-18","Геометрия изометрических погружений и вторые фундаментальные формы","DG-F","IV","outline_detailed",17,["DG-13","DG-12","TEN-17","DG-02"],""],
+    ["DG-19","Внутренняя и внешняя геометрия кривых и поверхностей","DG-F","IV","outline_detailed",17,["DG-18","DG-14","AG-08","AG-02"],""],
+    ["DG-20","Теорема Гаусса–Бонне и геометрия ориентированных поверхностей","DG-F","IV","outline_detailed",17,["DG-19","DG-11","TOP-20"],""],
+    ["DG-21","Псевдориманова и лоренцева геометрия","DG-G","IV","outline_detailed",17,["DG-14","DG-16","TEN-18","AM-24"],""],
+    ["DG-22","Глобальные дифференциальные операторы и геометрические модели поля","DG-G","IV","outline_detailed",17,["DG-11","DG-13","DG-20","DG-21","FA-16","SPEC-08","FA-18","SPEC-11"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
