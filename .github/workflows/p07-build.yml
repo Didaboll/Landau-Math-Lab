@@ -1,0 +1,73 @@
+name: P07 Nova build verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/p07-build.yml'
+      - 'apps/web/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'scripts/**'
+      - 'schemas/**'
+      - 'docs/curriculum/**'
+      - 'tests/fixtures/p05/**'
+permissions:
+  contents: read
+concurrency:
+  group: p07-build
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      CI: 'true'
+      ASTRO_TELEMETRY_DISABLED: '1'
+      npm_config_fund: 'false'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate curriculum and contracts
+        run: |
+          set -euxo pipefail
+          node --version
+          npm --version
+          python3 --version
+          node scripts/validate_curriculum.mjs --self-test
+          node scripts/validate_routes.mjs --self-test
+          npm test
+          python3 -m venv "$RUNNER_TEMP/p07-venv"
+          source "$RUNNER_TEMP/p07-venv/bin/activate"
+          python -m pip install --disable-pip-version-check jsonschema==4.25.1 playwright==1.58.0
+          npm run check:contracts
+      - name: Resolve and install dependencies
+        run: |
+          set -euxo pipefail
+          if [ ! -f package-lock.json ]; then
+            npm install --package-lock-only --ignore-scripts --no-audit
+          fi
+          npm ci --no-audit
+          npm ls --all
+          node scripts/p07_lock_evidence.mjs
+      - name: Verify static build
+        run: npm run build
+      - name: Chromium smoke and local network isolation
+        run: |
+          set -euxo pipefail
+          source "$RUNNER_TEMP/p07-venv/bin/activate"
+          python -m playwright install --with-deps chromium
+          python scripts/p07_browser.py
+      - name: Inspect dependency inventory
+        run: |
+          set -euxo pipefail
+          npm sbom --sbom-format=cyclonedx > "$RUNNER_TEMP/p07-sbom.json"
+          node -e 'const fs=require("node:fs");const s=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+"/p07-sbom.json"));console.log("SBOM_COMPONENTS="+(s.components||[]).length);console.log(JSON.stringify((s.components||[]).map(c=>({name:c.name,version:c.version,licenses:c.licenses||[]}))))'
+          sha256sum "$RUNNER_TEMP/p07-sbom.json"
+          npm audit --audit-level=high
