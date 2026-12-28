@@ -56,7 +56,8 @@ function graphStats(chapters,bridges){
   return {vertices:g.size,edges:[...g.values()].reduce((n,a)=>n+a.length,0),detailed:chapters.filter(c=>c.status==="outline_detailed").length,pending:chapters.filter(c=>c.status==="outline_pending").length,topics:chapters.reduce((n,c)=>n+c.topics,0),order};
 }
 
-function buildRegistry(roadmap,files,bridges){
+function buildRegistry(roadmap,files,bridges,graphStatus="preliminary_until_P04"){
+  assert(["preliminary_until_P04","p04_baseline_pending_approval"].includes(graphStatus),"Unknown graph status");
   const plan=planFromRoadmap(roadmap),disciplines=[],chapters=[];
   for(const p of plan){
     const f=files[p.code],records=f?parseOutline(p.code,f.content):[];
@@ -67,7 +68,8 @@ function buildRegistry(roadmap,files,bridges){
   }
   for(const code of Object.keys(files))assert(plan.some(p=>p.code===code),"Unknown outline "+code);
   const stats=graphStats(chapters,bridges);
-  return {schema:1,graph_status:"preliminary_until_P04",edge_direction:"chapter_to_prerequisite",planned_slots:436,stats:{vertices:stats.vertices,edges:stats.edges,detailed:stats.detailed,pending:stats.pending,not_outlined:436-stats.vertices,topics:stats.topics},disciplines,chapter_fields:["id","title","section","level","status","topics","prerequisites","external"],chapters:chapters.map(c=>[c.id,c.title,c.section,c.level,c.status,c.topics,c.prerequisites,c.external]),candidate_bridges:bridges};
+  if(graphStatus==="p04_baseline_pending_approval")assert(stats.vertices===436&&stats.detailed===436&&stats.pending===0,"P04 requires all chapters detailed");
+  return {schema:1,graph_status:graphStatus,edge_direction:"chapter_to_prerequisite",planned_slots:436,stats:{vertices:stats.vertices,edges:stats.edges,detailed:stats.detailed,pending:stats.pending,not_outlined:436-stats.vertices,topics:stats.topics},disciplines,chapter_fields:["id","title","section","level","status","topics","prerequisites","external"],chapters:chapters.map(c=>[c.id,c.title,c.section,c.level,c.status,c.topics,c.prerequisites,c.external]),candidate_bridges:bridges};
 }
 
 function encodeRegistry(r){
@@ -76,9 +78,9 @@ function encodeRegistry(r){
 
 function checkRegistry(r,stored){assert(JSON.stringify(r)===JSON.stringify(stored),"Stale or changed registry; regenerate with --write and review diff");}
 
-function selfTest(roadmap,files,bridges){
+function selfTest(roadmap,files,bridges,graphStatus="preliminary_until_P04"){
   const tests=[];function run(name,fn){fn();tests.push(name);}function rejects(fn,pattern){let err;try{fn();}catch(e){err=String(e);}assert(err&&pattern.test(err),"Expected error "+pattern+"; got "+err);}
-  const r=buildRegistry(roadmap,files,bridges);const cs=r.chapters.map(row=>Object.fromEntries(r.chapter_fields.map((k,i)=>[k,row[i]])));
+  const r=buildRegistry(roadmap,files,bridges,graphStatus);const cs=r.chapters.map(row=>Object.fromEntries(r.chapter_fields.map((k,i)=>[k,row[i]])));
   run("roundtrip",()=>checkRegistry(r,JSON.parse(encodeRegistry(r))));
   run("study order",()=>{const o=graphStats(cs,bridges).order;assert(o.indexOf("ODE-08")<o.indexOf("LA-22")&&o.indexOf("LA-22")<o.indexOf("ODE-09"),"Wrong study order");});
   run("duplicate vertex",()=>rejects(()=>graphStats([...cs,cs[0]],bridges),/Duplicate/));
@@ -86,12 +88,12 @@ function selfTest(roadmap,files,bridges){
   run("self loop",()=>rejects(()=>graphStats(cs.map((c,i)=>i?c:{...c,prerequisites:[c.id]}),bridges),/Cycle/));
   run("two-vertex cycle",()=>rejects(()=>graphStats(cs.map((c,i)=>i>1?c:{...c,prerequisites:[cs[1-i].id]}),bridges),/Cycle/));
   run("missing bridge endpoint",()=>rejects(()=>graphStats(cs,{...bridges,"FND-01":["ZZ-99"]}),/Missing/));
-  run("missing field",()=>{const f={...files,FND:{...files.FND,content:files.FND.content.replace(/^- Цель и формируемый навык:.*$/mu,"")}};rejects(()=>buildRegistry(roadmap,f,bridges),/invalid field/);});
-  run("missing slot",()=>{const f={...files,FND:{...files.FND,content:files.FND.content.replace(/^### FND-01 —.*$/mu,"### Missing heading")}};rejects(()=>buildRegistry(roadmap,f,bridges),/Slot count/);});
+  run("missing field",()=>{const f={...files,FND:{...files.FND,content:files.FND.content.replace(/^- Цель и формируемый навык:.*$/mu,"")}};rejects(()=>buildRegistry(roadmap,f,bridges,graphStatus),/invalid field/);});
+  run("missing slot",()=>{const f={...files,FND:{...files.FND,content:files.FND.content.replace(/^### FND-01 —.*$/mu,"### Missing heading")}};rejects(()=>buildRegistry(roadmap,f,bridges,graphStatus),/Slot count/);});
   run("pending fixture",()=>{const c=parseOutline("TOP","### TOP-01 — Пример\n- Раздел: TOP-A. Уровень: II. Статус: planned / outline_pending.\n- Предварительные обязательные главы: FND-01.\n- Граница содержания: пример.\n");assert(c.length===1&&c[0].status==="outline_pending"&&c[0].topics===0,"Pending parse");});
-  run("deterministic registry",()=>checkRegistry(r,buildRegistry(roadmap,files,bridges)));
+  run("deterministic registry",()=>checkRegistry(r,buildRegistry(roadmap,files,bridges,graphStatus)));
   run("stale registry",()=>rejects(()=>checkRegistry(r,{...r,stats:{...r.stats,edges:r.stats.edges+1}}),/Stale/));
-  run("changed source fingerprint",()=>{const f={...files,FND:{...files.FND,sha:"0".repeat(40)}};rejects(()=>checkRegistry(buildRegistry(roadmap,f,bridges),r),/Stale/);});
+  run("changed source fingerprint",()=>{const f={...files,FND:{...files.FND,sha:"0".repeat(40)}};rejects(()=>checkRegistry(buildRegistry(roadmap,f,bridges,graphStatus),r),/Stale/);});
   return {registry:r,tests};
 }
 
@@ -108,12 +110,15 @@ function main(){
     const buf=readFileSync(join(root,"docs/curriculum",name));
     files[name.slice(0,-3)]={content:buf.toString("utf8"),sha:gitBlob(buf)};
   }
-  const bridges=JSON.parse(read("docs/curriculum/bridges.json")).edges;
-  const r=buildRegistry(roadmap,files,bridges);
+  const bridgeDoc=JSON.parse(read("docs/curriculum/bridges.json"));
+  assert(bridgeDoc.schema===1&&bridgeDoc.direction==="chapter_to_prerequisite","Invalid bridge metadata");
+  const bridges=bridgeDoc.edges,graphStatus=bridgeDoc.graph_status||"preliminary_until_P04";
+  if(graphStatus==="p04_baseline_pending_approval")assert(bridgeDoc.status==="mandatory_p04_baseline_pending_approval","P04 bridge status mismatch");
+  const r=buildRegistry(roadmap,files,bridges,graphStatus);
   const path=join(root,"docs/curriculum/registry.json");
   if(mode==="--write"){writeFileSync(path+".tmp",encodeRegistry(r));renameSync(path+".tmp",path);}
   else checkRegistry(r,JSON.parse(read("docs/curriculum/registry.json")));
-  if(mode==="--self-test")console.log("Self-tests:",selfTest(roadmap,files,bridges).tests.join(", "));
+  if(mode==="--self-test")console.log("Self-tests:",selfTest(roadmap,files,bridges,graphStatus).tests.join(", "));
   console.log(JSON.stringify(r.stats));
   console.log("Structural validation OK; no mathematical acceptance implied.");
 }

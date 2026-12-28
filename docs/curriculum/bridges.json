@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "status": "candidate_until_P04",
+  "status": "mandatory_p04_baseline_pending_approval",
   "direction": "chapter_to_prerequisite",
   "sources": [
     "docs/curriculum/LA.md (таблица мостов AG)",
     "docs/curriculum/P02-summary.md (LA-22 → MA)",
-    "docs/curriculum/ODE.md (LA-22 → ODE-08)"
+    "docs/curriculum/ODE.md (LA-22 → ODE-08)",
+    "docs/curriculum/P04-decisions.json"
   ],
   "edges": {
     "AG-06": [
@@ -40,7 +41,43 @@
       "MA-18",
       "MA-19",
       "ODE-08"
+    ],
+    "TEN-07": [
+      "DG-01",
+      "DG-02",
+      "DG-04"
+    ],
+    "TEN-10": [
+      "DG-05"
+    ],
+    "LIE-11": [
+      "REP-07"
+    ],
+    "AT-10": [
+      "DT-03"
+    ],
+    "DT-03": [
+      "DT-07"
+    ],
+    "PR-10": [
+      "MEAS-09"
+    ],
+    "PR-11": [
+      "MEAS-14"
+    ],
+    "PR-14": [
+      "MEAS-08"
+    ],
+    "CV-11": [
+      "FA-17"
+    ],
+    "LIE-14": [
+      "AT-13"
+    ],
+    "AT-18": [
+      "DT-10"
     ]
   },
-  "note": "Кандидаты из прежних проверок. Не изменяют исходные оглавления; окончательное утверждение P04. Тематические связи и внешние теоремы без ID не становятся обязательными рёбрами автоматически."
+  "note": "Активные дополнительные обязательные рёбра P04. Старое имя candidate_bridges в registry schema 1 сохраняется для совместимости; при graph_status p04_baseline_pending_approval его содержимое — обязательное дополнение к явным prerequisites. Исходные оглавления и исторические отчёты не меняются; пользовательское согласование программы до P07.",
+  "graph_status": "p04_baseline_pending_approval"
 }

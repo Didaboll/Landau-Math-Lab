@@ -1,0 +1,770 @@
+{
+  "schema": 1,
+  "base_commit": "d052f928c59231e9ecb34d439abafb69ffb843e8",
+  "status": "p04_baseline_pending_approval",
+  "edge_direction": "chapter_to_prerequisite",
+  "policy": "mandatory and transitive are effective prerequisites; recommended_or_external does not block navigation; rejected_cycle is never activated. Historical candidate_bridges is an active overlay in schema 1 after P04.",
+  "baseline_edges": 1529,
+  "active_edges": 1542,
+  "decisions": [
+    {
+      "chapter": "AG-06",
+      "reference": "LA-05",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-06",
+      "reference": "LA-12",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-06",
+      "reference": "LA-15",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-07",
+      "reference": "LA-05",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-07",
+      "reference": "LA-15",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-07",
+      "reference": "LA-16",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-09",
+      "reference": "LA-01",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-09",
+      "reference": "LA-02",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-09",
+      "reference": "LA-05",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-09",
+      "reference": "LA-06",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-09",
+      "reference": "LA-07",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-09",
+      "reference": "LA-16",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-10",
+      "reference": "FND-07",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-10",
+      "reference": "LA-01",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-10",
+      "reference": "LA-06",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-10",
+      "reference": "LA-07",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "AG-10",
+      "reference": "LA-09",
+      "classification": "mandatory",
+      "reason": "Закрепление явно ожидавшихся линейно-алгебраических компетенций AG по P02; не вводить обратные зависимости."
+    },
+    {
+      "chapter": "LA-22",
+      "reference": "MA-13",
+      "classification": "mandatory",
+      "reason": "Закрепление MA-рядов и независимой базовой линейной ОДУ; порядок ODE-08 → LA-22 → ODE-09."
+    },
+    {
+      "chapter": "LA-22",
+      "reference": "MA-16",
+      "classification": "mandatory",
+      "reason": "Закрепление MA-рядов и независимой базовой линейной ОДУ; порядок ODE-08 → LA-22 → ODE-09."
+    },
+    {
+      "chapter": "LA-22",
+      "reference": "MA-17",
+      "classification": "mandatory",
+      "reason": "Закрепление MA-рядов и независимой базовой линейной ОДУ; порядок ODE-08 → LA-22 → ODE-09."
+    },
+    {
+      "chapter": "LA-22",
+      "reference": "MA-18",
+      "classification": "mandatory",
+      "reason": "Закрепление MA-рядов и независимой базовой линейной ОДУ; порядок ODE-08 → LA-22 → ODE-09."
+    },
+    {
+      "chapter": "LA-22",
+      "reference": "MA-19",
+      "classification": "mandatory",
+      "reason": "Закрепление MA-рядов и независимой базовой линейной ОДУ; порядок ODE-08 → LA-22 → ODE-09."
+    },
+    {
+      "chapter": "LA-22",
+      "reference": "ODE-08",
+      "classification": "mandatory",
+      "reason": "Закрепление MA-рядов и независимой базовой линейной ОДУ; порядок ODE-08 → LA-22 → ODE-09."
+    },
+    {
+      "chapter": "TEN-07",
+      "reference": "DG-01",
+      "classification": "mandatory",
+      "reason": "Карты, ранг и абстрактное касательное расслоение; DG-04 не требует TEN-07."
+    },
+    {
+      "chapter": "TEN-07",
+      "reference": "DG-02",
+      "classification": "mandatory",
+      "reason": "Карты, ранг и абстрактное касательное расслоение; DG-04 не требует TEN-07."
+    },
+    {
+      "chapter": "TEN-07",
+      "reference": "DG-04",
+      "classification": "mandatory",
+      "reason": "Карты, ранг и абстрактное касательное расслоение; DG-04 не требует TEN-07."
+    },
+    {
+      "chapter": "TEN-10",
+      "reference": "DG-05",
+      "classification": "mandatory",
+      "reason": "Потоки и поля; DG-05 строит их через ODE и DG-04 без локальных формул TEN-10."
+    },
+    {
+      "chapter": "LIE-11",
+      "reference": "REP-07",
+      "classification": "mandatory",
+      "reason": "Корневые цепочки используют конечномерные sl₂-модули; REP-07 не требует общей теории корней."
+    },
+    {
+      "chapter": "AT-10",
+      "reference": "DT-03",
+      "classification": "mandatory",
+      "reason": "Гладкое сравнение сингулярных цепей необходимо для сравнительной теоремы де Рама; DT-03 не требует AT-10."
+    },
+    {
+      "chapter": "DT-03",
+      "reference": "DT-07",
+      "classification": "mandatory",
+      "reason": "Сглаживание в собственном вложении использует трубчатую ретракцию; DT-07 опирается на DT-02, а не DT-03."
+    },
+    {
+      "chapter": "PR-10",
+      "reference": "MEAS-09",
+      "classification": "mandatory",
+      "reason": "Общие независимые семейства и произведения мер требуют Тонелли–Фубини и построения произведения."
+    },
+    {
+      "chapter": "PR-11",
+      "reference": "MEAS-14",
+      "classification": "mandatory",
+      "reason": "Общее условное ожидание требует мерного построения; RN MEAS-12 достигается транзитивно."
+    },
+    {
+      "chapter": "PR-14",
+      "reference": "MEAS-08",
+      "classification": "mandatory",
+      "reason": "Критерий Витали и равномерная интегрируемость требуют общих мерных предельных теорем."
+    },
+    {
+      "chapter": "CV-11",
+      "reference": "FA-17",
+      "classification": "mandatory",
+      "reason": "Слабые производные и Соболевские пространства; FA-12, FA-03 и MEAS-11 достигаются транзитивно; FA-17 имеет независимое локальное доказательство."
+    },
+    {
+      "chapter": "LIE-14",
+      "reference": "AT-13",
+      "classification": "mandatory",
+      "reason": "Односвязность SU(n) обосновывается точной последовательностью фибрации; AT-13 строит фибрацию независимо от классификации корней, SU(3) и Haar."
+    },
+    {
+      "chapter": "AT-18",
+      "reference": "DT-10",
+      "classification": "mandatory",
+      "reason": "Подсчёт регулярных прообразов в модели числа Черна должен опираться на гладкую степень; DT-10 не требует AT-18."
+    },
+    {
+      "chapter": "PR-11",
+      "reference": "MEAS-12",
+      "classification": "transitive",
+      "reason": "RN уже через MEAS-14.",
+      "existing_path": [
+        "PR-11",
+        "MEAS-14",
+        "MEAS-12"
+      ]
+    },
+    {
+      "chapter": "CV-11",
+      "reference": "FA-03",
+      "classification": "transitive",
+      "reason": "Гильбертов и слабый аппарат уже через FA-17.",
+      "existing_path": [
+        "CV-11",
+        "FA-17",
+        "FA-12",
+        "FA-11",
+        "FA-10",
+        "FA-07",
+        "FA-06",
+        "FA-05",
+        "FA-03"
+      ]
+    },
+    {
+      "chapter": "CV-11",
+      "reference": "FA-12",
+      "classification": "transitive",
+      "reason": "Гильбертов и слабый аппарат уже через FA-17.",
+      "existing_path": [
+        "CV-11",
+        "FA-17",
+        "FA-12"
+      ]
+    },
+    {
+      "chapter": "CV-12",
+      "reference": "FA-12",
+      "classification": "transitive",
+      "reason": "Через CV-11 и FA-17.",
+      "existing_path": [
+        "CV-12",
+        "CV-11",
+        "FA-17",
+        "FA-12"
+      ]
+    },
+    {
+      "chapter": "DIST-04",
+      "reference": "FA-17",
+      "classification": "transitive",
+      "reason": "Исходное обязательное ребро; не добавлять обратное.",
+      "existing_path": [
+        "DIST-04",
+        "FA-17"
+      ]
+    },
+    {
+      "chapter": "REP-12",
+      "reference": "AT-13",
+      "classification": "transitive",
+      "reason": "Через LIE-14, точная последовательность для SU(3).",
+      "existing_path": [
+        "REP-12",
+        "LIE-14",
+        "AT-13"
+      ]
+    },
+    {
+      "chapter": "DT-09",
+      "reference": "DT-07",
+      "classification": "transitive",
+      "reason": "Через DT-06 → DT-03, нормальная трубка.",
+      "existing_path": [
+        "DT-09",
+        "DT-06",
+        "DT-03",
+        "DT-07"
+      ]
+    },
+    {
+      "chapter": "PR-01",
+      "reference": "MEAS-01",
+      "classification": "recommended_or_external",
+      "reason": "Начальный вероятностный язык и конечные/счётные примеры независимы; для полного построения мер изучить MEAS отдельно."
+    },
+    {
+      "chapter": "PR-01",
+      "reference": "MEAS-02",
+      "classification": "recommended_or_external",
+      "reason": "Начальный вероятностный язык и конечные/счётные примеры независимы; для полного построения мер изучить MEAS отдельно."
+    },
+    {
+      "chapter": "PR-06",
+      "reference": "MEAS-10",
+      "classification": "recommended_or_external",
+      "reason": "Классические плотности и замена переменных уже из MA; общие pushforward и свёртка — доказательное расширение."
+    },
+    {
+      "chapter": "PR-12",
+      "reference": "MEAS-07",
+      "classification": "recommended_or_external",
+      "reason": "Доминирование и предельные операции — общие мерные теоремы; через PR-10/11 или внешнюю формулировку проверять нужные гипотезы."
+    },
+    {
+      "chapter": "CV-11",
+      "reference": "DIST-04",
+      "classification": "recommended_or_external",
+      "reason": "Слабая производная функций и локальное сглаживание доказываются в FA-17; общий аппарат распределений — последующее расширение."
+    },
+    {
+      "chapter": "CV-12",
+      "reference": "FA-16",
+      "classification": "recommended_or_external",
+      "reason": "Лакс–Мильграм — альтернативное решение, не обязательная предпосылка прямого метода."
+    },
+    {
+      "chapter": "NM-07",
+      "reference": "SPEC-02",
+      "classification": "recommended_or_external",
+      "reason": "Численные матричные алгоритмы используют LA; бесконечномерная спектральная теория — расширение, не входной барьер."
+    },
+    {
+      "chapter": "NM-07",
+      "reference": "SPEC-05",
+      "classification": "recommended_or_external",
+      "reason": "Численные матричные алгоритмы используют LA; бесконечномерная спектральная теория — расширение, не входной барьер."
+    },
+    {
+      "chapter": "NM-07",
+      "reference": "SPEC-10",
+      "classification": "recommended_or_external",
+      "reason": "Численные матричные алгоритмы используют LA; бесконечномерная спектральная теория — расширение, не входной барьер."
+    },
+    {
+      "chapter": "NM-07",
+      "reference": "SPEC-11",
+      "classification": "recommended_or_external",
+      "reason": "Численные матричные алгоритмы используют LA; бесконечномерная спектральная теория — расширение, не входной барьер."
+    },
+    {
+      "chapter": "VA-12",
+      "reference": "TOP-13",
+      "classification": "recommended_or_external",
+      "reason": "Звёздная область и явный гомотопический оператор имеют самостоятельный локальный вывод; общая простосвязная версия — дополнительная."
+    },
+    {
+      "chapter": "VA-12",
+      "reference": "TOP-14",
+      "classification": "recommended_or_external",
+      "reason": "Звёздная область и явный гомотопический оператор имеют самостоятельный локальный вывод; общая простосвязная версия — дополнительная."
+    },
+    {
+      "chapter": "AM-14",
+      "reference": "DG-08",
+      "classification": "recommended_or_external",
+      "reason": "Локальные канонические формы доказываются координатно; общий аппарат форм — углубление."
+    },
+    {
+      "chapter": "AM-14",
+      "reference": "DG-09",
+      "classification": "recommended_or_external",
+      "reason": "Локальные канонические формы доказываются координатно; общий аппарат форм — углубление."
+    },
+    {
+      "chapter": "DT-01",
+      "reference": "AT-04",
+      "classification": "recommended_or_external",
+      "reason": "Локальная гомология для топологической инвариантности границы — внешняя лемма, не условие ввода гладкой категории."
+    },
+    {
+      "chapter": "MP-05",
+      "reference": "MP-09",
+      "classification": "recommended_or_external",
+      "reason": "Тепловой пример инверсии предварителен; полная задача после MP-09."
+    },
+    {
+      "chapter": "MP-13",
+      "reference": "MP-17",
+      "classification": "recommended_or_external",
+      "reason": "Формулы Бесселя — углубление после общего модального решения."
+    },
+    {
+      "chapter": "MP-17",
+      "reference": "MP-20",
+      "classification": "recommended_or_external",
+      "reason": "Локальная гамма-лемма достаточна, комплексная теория специальных функций не обязательна."
+    },
+    {
+      "chapter": "MP-19",
+      "reference": "MP-20",
+      "classification": "recommended_or_external",
+      "reason": "Аналогично локальная гамма-нормировка."
+    },
+    {
+      "chapter": "DG-06",
+      "reference": "DG-09",
+      "classification": "recommended_or_external",
+      "reason": "Локальная формула d одноформы доказывается до общей внешней производной."
+    },
+    {
+      "chapter": "CA-17",
+      "reference": "CA-20",
+      "classification": "recommended_or_external",
+      "reason": "Риманово отображение здесь точный внешний результат, полное доказательство CA-20."
+    },
+    {
+      "chapter": "LA-14",
+      "reference": "CA-10",
+      "classification": "recommended_or_external",
+      "reason": "ФТА используется как внешняя формулировка; не переносить анализ в базовый матричный курс."
+    },
+    {
+      "chapter": "LA-17",
+      "reference": "CA-10",
+      "classification": "recommended_or_external",
+      "reason": "Аналогично для факторизации над C."
+    },
+    {
+      "chapter": "ODE-07",
+      "reference": "CA-10",
+      "classification": "recommended_or_external",
+      "reason": "Факторизация характеристического многочлена как внешняя лемма."
+    },
+    {
+      "chapter": "MP-09",
+      "reference": "SP-12",
+      "classification": "mandatory",
+      "reason": "Уже исходное обязательное ребро. Вероятностное представление отделено от аналитического доказательства; не удалять без согласования изменения объёма главы."
+    },
+    {
+      "chapter": "CV-12",
+      "reference": "FA-18",
+      "classification": "rejected_cycle",
+      "reason": "FA-18 использует CV-12; прямой метод CV-12 использует FA-17/12 и точную внешнюю компактность только при необходимости.",
+      "cycle_if_mandatory": [
+        "CV-12",
+        "FA-18",
+        "CV-12"
+      ]
+    },
+    {
+      "chapter": "FA-17",
+      "reference": "DIST-04",
+      "classification": "rejected_cycle",
+      "reason": "DIST-04 требует FA-17; слабая производная функций, плотность и локальное сглаживание доказываются без общей теории распределений.",
+      "cycle_if_mandatory": [
+        "FA-17",
+        "DIST-04",
+        "FA-17"
+      ]
+    },
+    {
+      "chapter": "FA-05",
+      "reference": "SPEC-05",
+      "classification": "rejected_cycle",
+      "reason": "Ограниченные операторы до спектральной теории; не требовать спектральной теоремы для определения сопряжения.",
+      "cycle_if_mandatory": [
+        "FA-05",
+        "SPEC-05",
+        "SPEC-04",
+        "SPEC-02",
+        "SPEC-01",
+        "FA-05"
+      ]
+    },
+    {
+      "chapter": "FA-13",
+      "reference": "SPEC-05",
+      "classification": "rejected_cycle",
+      "reason": "Компактность до компактного спектра, конечномерные аппроксимации независимы.",
+      "cycle_if_mandatory": [
+        "FA-13",
+        "SPEC-05",
+        "SPEC-04",
+        "FA-14",
+        "FA-13"
+      ]
+    },
+    {
+      "chapter": "FA-14",
+      "reference": "SPEC-07",
+      "classification": "rejected_cycle",
+      "reason": "Альтернатива Фредгольма до спектральных мер.",
+      "cycle_if_mandatory": [
+        "FA-14",
+        "SPEC-07",
+        "SPEC-06",
+        "SPEC-05",
+        "SPEC-04",
+        "FA-14"
+      ]
+    },
+    {
+      "chapter": "FA-15",
+      "reference": "SPEC-08",
+      "classification": "rejected_cycle",
+      "reason": "Область сопряжённого оператора и замкнутость до спектральной теоремы.",
+      "cycle_if_mandatory": [
+        "FA-15",
+        "SPEC-08",
+        "FA-15"
+      ]
+    },
+    {
+      "chapter": "AA-11",
+      "reference": "CA-10",
+      "classification": "rejected_cycle",
+      "reason": "CA-10 использует деление многочлена AA-11; аналитическая ФТА не нужна для формальной алгебры.",
+      "cycle_if_mandatory": [
+        "AA-11",
+        "CA-10",
+        "AA-11"
+      ]
+    },
+    {
+      "chapter": "AM-19",
+      "reference": "LIE-08",
+      "classification": "rejected_cycle",
+      "reason": "LIE-08 опирается на AM-19; AM-19 сохраняет локальную модель и точные внешние теоремы о гладком факторе и редукции.",
+      "cycle_if_mandatory": [
+        "AM-19",
+        "LIE-08",
+        "AM-19"
+      ]
+    },
+    {
+      "chapter": "MP-14",
+      "reference": "MP-16",
+      "classification": "rejected_cycle",
+      "reason": "Прямая проверка ядра Пуассона в MP-14, Green-вывод позднее.",
+      "cycle_if_mandatory": [
+        "MP-14",
+        "MP-16",
+        "MP-15",
+        "MP-14"
+      ]
+    },
+    {
+      "chapter": "MP-15",
+      "reference": "MP-16",
+      "classification": "rejected_cycle",
+      "reason": "Формулы слоёв отложены; потенциал полного пространства строится независимо.",
+      "cycle_if_mandatory": [
+        "MP-15",
+        "MP-16",
+        "MP-15"
+      ]
+    },
+    {
+      "chapter": "AT-09",
+      "reference": "AT-15",
+      "classification": "rejected_cycle",
+      "reason": "Кольца проективных пространств как внешняя теорема; альтернативное доказательство классами позднее.",
+      "cycle_if_mandatory": [
+        "AT-09",
+        "AT-15",
+        "AT-14",
+        "AT-09"
+      ]
+    },
+    {
+      "chapter": "AT-09",
+      "reference": "AT-16",
+      "classification": "rejected_cycle",
+      "reason": "Кольца проективных пространств как внешняя теорема; альтернативное доказательство классами позднее.",
+      "cycle_if_mandatory": [
+        "AT-09",
+        "AT-16",
+        "AT-15",
+        "AT-14",
+        "AT-09"
+      ]
+    },
+    {
+      "chapter": "TOP-20",
+      "reference": "AT-06",
+      "classification": "rejected_cycle",
+      "reason": "Вводная степень использует гомологическое определение; Гуревич и классификация сферических карт позже.",
+      "cycle_if_mandatory": [
+        "TOP-20",
+        "AT-06",
+        "AT-05",
+        "TOP-20"
+      ]
+    }
+  ],
+  "proof_boundaries": [
+    {
+      "key": "E-FTA",
+      "owner": "CA-10",
+      "users": [
+        "LA-14",
+        "LA-17",
+        "AA-11",
+        "ODE-07"
+      ],
+      "rule": "В ранних главах только точная формулировка ФТА; CA-10 доказывает через Лиувилля и деление, не через аналитическую факторизацию AA-11."
+    },
+    {
+      "key": "E-MEASURE",
+      "owner": "MEAS-01–14",
+      "users": [
+        "PR-01",
+        "PR-04",
+        "PR-06",
+        "PR-10",
+        "PR-11",
+        "PR-14",
+        "PR-16",
+        "PR-17"
+      ],
+      "rule": "Общие мерные теоремы принадлежат MEAS; ранние конечные модели самостоятельны, после PR-10 активны мерные мосты. Не выдавать внешнюю лемму за доказанную."
+    },
+    {
+      "key": "E-WEAK",
+      "owner": "FA-17",
+      "users": [
+        "CV-11",
+        "DIST-04"
+      ],
+      "rule": "Слабые производные функций, локальное сглаживание и полнота; общие распределения DIST-04 позже. Для CV-12 общая компактность FA-18 внешняя, прямой метод независим."
+    },
+    {
+      "key": "E-SMOOTH",
+      "owner": "DG-01–05; DT-03/07",
+      "users": [
+        "TEN-07",
+        "TEN-10",
+        "AT-10",
+        "DT-03"
+      ],
+      "rule": "DG-04/05 строятся независимо от TEN-07/10; DT-07 до DT-03, DT-03 до AT-10. Гладкое сравнение цепей — точная внешняя относительная лемма до полной реализации."
+    },
+    {
+      "key": "E-DERHAM",
+      "owner": "AT-10",
+      "users": [
+        "DG-09",
+        "DG-11",
+        "DT-10",
+        "AT-16"
+      ],
+      "rule": "DG-09 владеет d и локальной точностью, DG-11 — Стоксом; сравнение с сингулярной теорией и мультипликативность — AT-10. DG не использует общее сравнение для локальных доказательств."
+    },
+    {
+      "key": "E-SL2",
+      "owner": "REP-07",
+      "users": [
+        "LIE-11",
+        "REP-08"
+      ],
+      "rule": "Частная интеграция su(2) использует точную внешнюю теорему LIE-06 и элементарную модель S³, не корневую классификацию."
+    },
+    {
+      "key": "E-FIBRATION",
+      "owner": "AT-13",
+      "users": [
+        "LIE-14",
+        "REP-12",
+        "DT-12"
+      ],
+      "rule": "Топологическая HLP и точная последовательность; SU(n) локальные ортонормированные дополнения независимы от максимальных торов; классификация AT-14, гладкая локальная тривиальность DT-12, геометрическая связность DG-12."
+    },
+    {
+      "key": "E-GEOMETRIC-REDUCTION",
+      "owner": "external; LIE-06/08; AM-19",
+      "users": [
+        "AM-19",
+        "LIE-08"
+      ],
+      "rule": "AM-19: локальное котангенциальное действие и точная внешняя теорема Марсдена–Вайнстейна/гладкого фактора; LIE-08 не доказывать через общий результат AM-19."
+    },
+    {
+      "key": "E-TOPOLOGY",
+      "owner": "TOP-19/20 introductory; AT-03–06, AT-09/11",
+      "users": [
+        "TOP-19",
+        "TOP-20",
+        "AT-09",
+        "AT-15",
+        "AT-16"
+      ],
+      "rule": "Вводные клеточные и кольцевые теоремы условны до доказательства, не использовать их для самодоказательства; отделить вычислительную модель от теоремы сравнения."
+    },
+    {
+      "key": "E-PDE",
+      "owner": "DIST-09/10; MP-07/09/12/14–16",
+      "users": [
+        "VA-13",
+        "VA-14",
+        "MP-14",
+        "MP-15",
+        "MP-16",
+        "MP-05"
+      ],
+      "rule": "VA-13 имеет локальный вывод среднего и фундаментального решения, VA-14 только условная разрешимость. MP-14 проверяет Пуассон напрямую; MP-16 выводит Green-представление позже."
+    },
+    {
+      "key": "E-DYNAMICS",
+      "owner": "external; ODE-14–20; DT-14/15",
+      "users": [
+        "ODE-14",
+        "ODE-16",
+        "ODE-20",
+        "DT-14",
+        "DT-15"
+      ],
+      "rule": "Хартман–Гробман, устойчивое многообразие, Пуанкаре–Бендиксон, Феничел и аналитическая компактность Морса требуют точных внешних формулировок; не считать доказанными из локального портрета."
+    },
+    {
+      "key": "E-EXTERNAL-THEOREMS",
+      "owner": "per-element source during P06/content",
+      "users": [],
+      "rule": "Остальные явно внешние теоремы во всех 25 оглавлениях сохраняются. Регистр не исчерпывает 6556 подтем: каждому использованию в реализации требуются точная формулировка, гипотезы, ссылка, проверка и отдельный ID теоремы; запрет замкнутого цикла доказательств даже при DAG глав."
+    }
+  ],
+  "verification": {
+    "source_parse": "25 actual outlines, 436 rows matched in two batches",
+    "source_snapshot": "d052f928c59231e9ecb34d439abafb69ffb843e8",
+    "pure_self_tests": [
+      "roundtrip",
+      "study order",
+      "duplicate vertex",
+      "missing prerequisite",
+      "self loop",
+      "two-vertex cycle",
+      "missing bridge endpoint",
+      "missing field",
+      "missing slot",
+      "pending fixture",
+      "deterministic registry",
+      "stale registry",
+      "changed source fingerprint"
+    ],
+    "fixture_scope": "registry-derived Markdown fixtures, identical parsed fields; not a local checkout",
+    "independent_topological_sort": "Kahn",
+    "local_cli": "not run: GitHub DNS unavailable from container",
+    "math_review": "targeted proof-dependency review; not exhaustive proof verification"
+  }
+}

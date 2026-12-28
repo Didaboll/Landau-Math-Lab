@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "graph_status": "preliminary_until_P04",
+  "graph_status": "p04_baseline_pending_approval",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":436,"edges":1529,"detailed":436,"pending":0,"not_outlined":0,"topics":6556},
+  "stats": {"vertices":436,"edges":1542,"detailed":436,"pending":0,"not_outlined":0,"topics":6556},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -470,5 +470,5 @@
     ["DT-17","Обрамлённые кобордизмы и конструкция Понтрягина–Тома","DT-G","V","outline_detailed",17,["DT-16","DT-07","AT-01","AT-06"],""],
     ["DT-18","Дифференциально-топологические инварианты и модели физики","DT-G","V","outline_detailed",17,["DT-15","DT-17","AT-18","AT-16","LIE-13","AT-12"],""]
   ],
-  "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
+  "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"],"TEN-07":["DG-01","DG-02","DG-04"],"TEN-10":["DG-05"],"LIE-11":["REP-07"],"AT-10":["DT-03"],"DT-03":["DT-07"],"PR-10":["MEAS-09"],"PR-11":["MEAS-14"],"PR-14":["MEAS-08"],"CV-11":["FA-17"],"LIE-14":["AT-13"],"AT-18":["DT-10"]}
 }
