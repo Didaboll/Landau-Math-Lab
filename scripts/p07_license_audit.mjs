@@ -57,7 +57,7 @@ if(process.argv.includes("--registry-evidence")){
 }
 const legacy=readFileSync(manifest.legacy.path),legacyLicense=readFileSync(manifest.legacy.licensePath);
 if(gitBlob(legacy)!==manifest.legacy.gitBlob||gitBlob(legacyLicense)!==manifest.legacy.licenseBlob)throw Error("Historical MathJax mismatch");
-const legacyHtml=readFileSync("releases/landau_math_lab_7_chapter.html"),copy=readFileSync(join(output,"legacy/ten-12.html"));if(!legacyHtml.equals(copy)||!legacyHtml.includes(legacy))throw Error("Legacy payload mismatch");
+const legacyHtml=readFileSync("releases/landau_math_lab_7_chapter.html"),copy=readFileSync(join(output,"legacy/ten-12.html"));const inlineLegacy=Buffer.from(legacy.toString("utf8").replace(/<\/script/gi,"<\\/script"));if(!legacyHtml.equals(copy)||(!legacyHtml.includes(legacy)&&!legacyHtml.includes(inlineLegacy)))throw Error("Legacy payload mismatch");
 retain(legacyLicense,manifest.legacy.licensePath+" | "+manifest.legacy.upstream);
 mkdirSync(join(output,"legacy"),{recursive:true});writeFileSync(join(output,"legacy/MATHJAX-LICENSE.txt"),legacyLicense);
 // Hash all generated non-HTML assets; match emitted font bytes to actual installed KaTeX files.

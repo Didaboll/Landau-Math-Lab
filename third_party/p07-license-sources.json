@@ -10,8 +10,13 @@
     },
     {
       "file": "pagefind-web-MIT.txt",
-      "source": "https://github.com/Pagefind/pagefind/blob/v1.6.0/pagefind_web/LICENSE",
-      "gitBlob": "ea5b60640b01f74e295037aa8a6b7d4ea278a739"
+      "source": "https://github.com/Pagefind/pagefind/blob/v1.6.0/LICENSE",
+      "gitBlob": "1bd8b4bc2b5b3ceba855e753ece50ab0e0e8b46f",
+      "symlink": {
+        "path": "https://github.com/Pagefind/pagefind/blob/v1.6.0/pagefind_web/LICENSE",
+        "gitBlob": "ea5b60640b01f74e295037aa8a6b7d4ea278a739",
+        "target": "../LICENSE"
+      }
     },
     {
       "file": "pagefind-node-MIT.txt",
