@@ -52,6 +52,16 @@
       "file": "rolldown-MIT.txt",
       "source": "https://github.com/rolldown/rolldown/blob/v1.5.1/LICENSE",
       "gitBlob": "afc0cdbabfb99ed4030bf9be2b852977f1ed72a0"
+    },
+    {
+      "file": "sharp-libvips-notices.md",
+      "source": "https://github.com/lovell/sharp-libvips/blob/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/THIRD-PARTY-NOTICES.md",
+      "gitBlob": "e6e343ff638ba6d444e1b5b2d66098bf0e9df098"
+    },
+    {
+      "file": "sharp-libvips-build-Apache.txt",
+      "source": "https://github.com/lovell/sharp-libvips/blob/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE",
+      "gitBlob": "8dada3edaf50dbc082c9a125058f25def75e625a"
     }
   ],
   "legacy": {
@@ -85,7 +95,83 @@
     ],
     "@rolldown/binding-linux-x64-gnu@1.5.1": [
       "rolldown-MIT.txt"
+    ],
+    "@img/sharp-libvips-linux-x64@1.3.5": [
+      "sharp-libvips-notices.md",
+      "sharp-libvips-build-Apache.txt"
     ]
   },
-  "note": "Supplemental exact upstream texts. SPDX OFL text requires actual font copyright information (collected separately). Additional source evidence to be collected in CI."
+  "note": "Exact source notice texts and pinned font metadata; native binary packages are not distributed. Build-only records without upstream notice text are retained as declarations, never represented as recovered license texts. No project license selected.",
+  "buildOnlyDeclarations": [
+    {
+      "name": "@img/sharp-libvips-linux-x64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "gitHead": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+      "repository": {
+        "url": "git+https://github.com/lovell/sharp-libvips.git",
+        "type": "git",
+        "directory": "npm/linux-x64"
+      },
+      "source": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-x64/1.3.5",
+      "path": "node_modules/@img/sharp-libvips-linux-x64",
+      "disposition": "build-only; no standalone node_modules distribution; verify absent from actual client bundle; license declaration not a substitute for original notice"
+    },
+    {
+      "name": "am-i-vibing",
+      "version": "0.5.0",
+      "license": "MIT",
+      "gitHead": null,
+      "repository": {
+        "url": "git+https://github.com/ascorbic/am-i-vibing.git",
+        "type": "git",
+        "directory": "packages/am-i-vibing"
+      },
+      "source": "https://registry.npmjs.org/am-i-vibing/0.5.0",
+      "path": "node_modules/am-i-vibing",
+      "disposition": "build-only; no standalone node_modules distribution; verify absent from actual client bundle; license declaration not a substitute for original notice"
+    },
+    {
+      "name": "boolbase",
+      "version": "1.0.0",
+      "license": "ISC",
+      "gitHead": null,
+      "repository": {
+        "url": "https://github.com/fb55/boolbase",
+        "type": "git"
+      },
+      "source": "https://registry.npmjs.org/boolbase/1.0.0",
+      "path": "node_modules/boolbase",
+      "disposition": "build-only; no standalone node_modules distribution; verify absent from actual client bundle; license declaration not a substitute for original notice"
+    },
+    {
+      "name": "piccolore",
+      "version": "0.1.3",
+      "license": "ISC",
+      "gitHead": null,
+      "repository": {
+        "url": "git+https://github.com/delucis/piccolore.git",
+        "type": "git"
+      },
+      "source": "https://registry.npmjs.org/piccolore/0.1.3",
+      "path": "node_modules/piccolore",
+      "disposition": "build-only; no standalone node_modules distribution; verify absent from actual client bundle; license declaration not a substitute for original notice"
+    },
+    {
+      "name": "process-ancestry",
+      "version": "0.1.0",
+      "license": "MIT",
+      "gitHead": null,
+      "repository": {
+        "url": "git+https://github.com/ascorbic/process-ancestry.git",
+        "type": "git",
+        "directory": "packages/process-ancestry"
+      },
+      "source": "https://registry.npmjs.org/process-ancestry/0.1.0",
+      "path": "node_modules/process-ancestry",
+      "disposition": "build-only; no standalone node_modules distribution; verify absent from actual client bundle; license declaration not a substitute for original notice"
+    }
+  ],
+  "fontEvidence": "third_party/p07-fonts.json",
+  "fontEvidenceRun": 52329116030
 }

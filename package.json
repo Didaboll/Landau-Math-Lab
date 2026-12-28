@@ -17,10 +17,11 @@
     "check:contracts": "node scripts/check_p05_contracts.mjs && python scripts/check_p05_schema.py",
     "prepare:web": "node scripts/prepare_web.mjs --write",
     "dev": "npm run prepare:web && npm run dev --workspace @landau/web",
-    "build": "npm run check:curriculum && npm run prepare:web && npm run build --workspace @landau/web && npm run check:build",
+    "build": "npm run check:curriculum && npm run prepare:web && npm run build --workspace @landau/web && npm run check:build && npm run check:licenses",
     "preview": "npm run preview --workspace @landau/web",
     "sbom": "npm sbom --sbom-format=cyclonedx",
-    "check:build": "node scripts/check_web_dist.mjs"
+    "check:build": "node scripts/check_web_dist.mjs",
+    "check:licenses": "node scripts/p07_license_audit.mjs"
   },
   "overrides": {
     "css-select": "7.0.0",

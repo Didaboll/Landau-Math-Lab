@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,mkdirSync,existsSync,copyFileSync,readdirSync} from "node:fs";
+import {readFileSync,writeFileSync,mkdirSync,existsSync,copyFileSync,readdirSync,rmSync} from "node:fs";
 import {createHash} from "node:crypto";
 import {fileURLToPath} from "node:url";
 import {dirname,join} from "node:path";
@@ -19,6 +19,7 @@ if(mode==="--write"){
  for(const [p,s] of pages){const dest=join(docs,p);if(existsSync(dest))assert((p.endsWith(".mdx")?readFileSync(dest,"utf8").includes("{/* P07 GENERATED: do not edit; source registry */}"):readFileSync(dest,"utf8").includes("<!-- P07 GENERATED: do not edit; source registry -->")),"Refusing to overwrite authored page "+p);}
  for(const [p,s] of pages){const dest=join(docs,p);mkdirSync(dirname(dest),{recursive:true});writeFileSync(dest,s);}
  const gen=join(root,"apps/web/src/generated");mkdirSync(gen,{recursive:true});
+ rmSync(join(gen,"p07-bundles"),{recursive:true,force:true});
  writeFileSync(join(gen,"sidebar.json"),JSON.stringify([{label:"Обзор",items:[{slug:"math",label:"Программа"},{slug:"routes",label:"Маршруты"},{slug:"status",label:"Состояние"},{slug:"smoke",label:"Проверка компонентов"}]},...c.disciplines.map(d=>({label:d.title,collapsed:true,items:d.chapters.map(r=>({slug:r.slug,label:r.id+" — "+r.title}))}))],null,2));
  writeFileSync(join(gen,"routes.json"),JSON.stringify(c.routes.map(r=>({...r,links:r.order.map(id=>({id,url:c.chapters.find(q=>q.id===id).url}))})),null,2));
  const publicDir=join(root,"apps/web/public/legacy");mkdirSync(publicDir,{recursive:true});copyFileSync(join(root,"releases/landau_math_lab_7_chapter.html"),join(publicDir,"ten-12.html"));

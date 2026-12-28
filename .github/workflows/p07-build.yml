@@ -73,7 +73,7 @@ jobs:
           sha256sum "$RUNNER_TEMP/p07-sbom.json"
           if [ -f apps/web/dist/index.html ]; then
             cp "$RUNNER_TEMP/p07-sbom.json" apps/web/dist/sbom.cdx.json
-            node scripts/p07_license_audit.mjs --registry-evidence
+            node scripts/p07_license_audit.mjs
             source "$RUNNER_TEMP/p07-venv/bin/activate"
             python scripts/p07_font_audit.py
           fi
