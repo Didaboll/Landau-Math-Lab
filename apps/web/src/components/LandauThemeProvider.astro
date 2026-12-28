@@ -1,0 +1,27 @@
+---
+// Small project-specific theme adapter; the visual theme is still official Nova.
+---
+<script is:inline>
+  (() => {
+    const key = 'landau-theme-v1';
+    const media = matchMedia('(prefers-color-scheme: dark)');
+    const root = document.documentElement;
+    const saved = () => { try { const t=localStorage.getItem(key); return t==='light'||t==='dark'?t:null; } catch { return null; } };
+    function apply(t) {
+      root.dataset.theme=t;
+      root.classList.toggle('dark',t==='dark');
+      root.style.colorScheme=t;
+      document.querySelectorAll('[data-landau-theme-toggle]').forEach(b=>b.setAttribute('aria-pressed',String(t==='dark')));
+    }
+    apply(saved() || (media.matches?'dark':'light'));
+    document.addEventListener('DOMContentLoaded',()=>apply(saved() || (media.matches?'dark':'light')), {once:true});
+    media.addEventListener('change',()=>{if(!saved())apply(media.matches?'dark':'light');});
+    document.addEventListener('click',e=>{
+      const button=e.target instanceof Element?e.target.closest('[data-landau-theme-toggle]'):null;
+      if(!button)return;
+      const t=root.dataset.theme==='dark'?'light':'dark';
+      try{localStorage.setItem(key,t);}catch{}
+      apply(t);
+    });
+  })();
+</script>

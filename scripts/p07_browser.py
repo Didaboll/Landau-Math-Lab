@@ -65,7 +65,7 @@ with subprocess.Popen(["npm","run","preview"],cwd=ROOT,start_new_session=True,
             # Exercise the actual UI; don't set data-theme or localStorage from the test.
             theme_pattern=re.compile(r"тем|theme|оформлен|режим|цвет|color|scheme|appearance|mode",re.I)
             theme_select=page.locator("select").filter(has=page.locator("option[value='dark']")).filter(visible=True).first
-            theme_button=page.locator("astro-theme-toggle button, theme-toggle button, button[data-theme-toggle], button[data-toggle-theme], button[id*='theme' i], button[class*='theme-toggle' i]").filter(visible=True).first
+            theme_button=page.locator("button[data-landau-theme-toggle], astro-theme-toggle button, theme-toggle button, button[data-theme-toggle], button[data-toggle-theme], button[id*='theme' i], button[class*='theme-toggle' i]").filter(visible=True).first
             if not theme_button.count():
                 theme_button=page.get_by_role("button",name=theme_pattern).filter(visible=True).first
             print("P07_THEME_DOM "+json.dumps(page.locator("button,select,[role='switch']").evaluate_all("(els)=>els.slice(0,40).map(e=>({tag:e.tagName,id:e.id,role:e.getAttribute('role'),aria:e.getAttribute('aria-label'),title:e.title,text:(e.textContent||'').trim().slice(0,80),visible:!!(e.offsetWidth||e.offsetHeight||e.getClientRects().length)}))"),ensure_ascii=False),flush=True)
@@ -77,7 +77,9 @@ with subprocess.Popen(["npm","run","preview"],cwd=ROOT,start_new_session=True,
                     theme_button.click()
                 expect(page.locator("html")).to_have_attribute("data-theme",theme)
                 check(page.locator("h1").first.evaluate("(el)=>getComputedStyle(el).backgroundImage")== "none","heading gradient "+theme)
-            print("P07_THEMES=2",flush=True)
+            page.reload(wait_until="load")
+            expect(page.locator("html")).to_have_attribute("data-theme","dark")
+            print("P07_THEMES=2 PERSISTENCE=passed",flush=True)
             page.goto(URL+"routes/",wait_until="load")
             picker=page.locator("#p07-route")
             expect(picker.locator("option")).to_have_count(12)

@@ -51,10 +51,7 @@ jobs:
         id: deps
         run: |
           set -euxo pipefail
-          # Temporary migration in disposable runner; preserve the committed old lock in Git history.
-          echo '953a7588d33eb9ef8a076ae22488567f844da6bb3bc668854f9c5666d274b362  package-lock.json' | sha256sum -c -
-          rm package-lock.json
-          npm install --package-lock-only --ignore-scripts --no-audit
+          # Strict reproducible install from committed lock.
           npm ci --no-audit
           npm ls --all
           node --input-type=module -e 'import {optimize} from "svgo"; const r=optimize("<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2 2\"><style>.a {fill:red}</style><path class=\"a\" d=\"M0 0h2v2Z\"/></svg>"); if(!r.data.includes("<svg")) throw Error("SVGO smoke"); console.log("P07_SVGO=passed")'
@@ -74,4 +71,8 @@ jobs:
           npm sbom --sbom-format=cyclonedx > "$RUNNER_TEMP/p07-sbom.json"
           node -e 'const fs=require("node:fs");const s=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+"/p07-sbom.json"));console.log("SBOM_COMPONENTS="+(s.components||[]).length);console.log(JSON.stringify((s.components||[]).map(c=>({name:c.name,version:c.version,licenses:c.licenses||[]}))))'
           sha256sum "$RUNNER_TEMP/p07-sbom.json"
+          if [ -f apps/web/dist/index.html ]; then
+            cp "$RUNNER_TEMP/p07-sbom.json" apps/web/dist/sbom.cdx.json
+            node scripts/p07_notices.mjs
+          fi
           npm audit --audit-level=high
