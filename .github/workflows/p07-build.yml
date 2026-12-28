@@ -45,7 +45,7 @@ jobs:
           npm test
           python3 -m venv "$RUNNER_TEMP/p07-venv"
           source "$RUNNER_TEMP/p07-venv/bin/activate"
-          python -m pip install --disable-pip-version-check jsonschema==4.25.1 playwright==1.58.0
+          python -m pip install --disable-pip-version-check jsonschema==4.25.1 playwright==1.58.0 fonttools==4.61.1 brotli==1.2.0
           npm run check:contracts
       - name: Resolve and install dependencies
         id: deps
@@ -73,6 +73,8 @@ jobs:
           sha256sum "$RUNNER_TEMP/p07-sbom.json"
           if [ -f apps/web/dist/index.html ]; then
             cp "$RUNNER_TEMP/p07-sbom.json" apps/web/dist/sbom.cdx.json
-            node scripts/p07_notices.mjs
+            node scripts/p07_license_audit.mjs --registry-evidence
+            source "$RUNNER_TEMP/p07-venv/bin/activate"
+            python scripts/p07_font_audit.py
           fi
           npm audit --audit-level=high

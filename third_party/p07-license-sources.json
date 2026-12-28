@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "scope": "P07 installed Linux build tree and actual static output; no node_modules distribution",
+  "lockSha256": "10258d5ce81ee39f0fb3f63d97e0944ba48601b9c7a50922911bca08855d9e2a",
+  "sources": [
+    {
+      "file": "pagefind-MIT.txt",
+      "source": "https://github.com/Pagefind/pagefind/blob/v1.6.0/LICENSE",
+      "gitBlob": "1bd8b4bc2b5b3ceba855e753ece50ab0e0e8b46f"
+    },
+    {
+      "file": "pagefind-web-MIT.txt",
+      "source": "https://github.com/Pagefind/pagefind/blob/v1.6.0/pagefind_web/LICENSE",
+      "gitBlob": "ea5b60640b01f74e295037aa8a6b7d4ea278a739"
+    },
+    {
+      "file": "pagefind-node-MIT.txt",
+      "source": "https://github.com/Pagefind/pagefind/blob/v1.6.0/wrappers/node/LICENSE/LICENSE",
+      "gitBlob": "1a92e1c27d66e56d91939ed173041337f9e87eb4"
+    },
+    {
+      "file": "pagefind-ripgrep-MIT.txt",
+      "source": "https://github.com/Pagefind/pagefind/blob/v1.6.0/wrappers/node/LICENSE/LICENSE-vscode-ripgrep",
+      "gitBlob": "4e2bb26d00e1531cf21bea629d88fb752ce0e630"
+    },
+    {
+      "file": "katex-MIT.txt",
+      "source": "https://github.com/KaTeX/KaTeX/blob/v0.19.4/LICENSE",
+      "gitBlob": "37c6433e3bedca7a97e08fe35d98582a5f7bac0c"
+    },
+    {
+      "file": "OFL-1.1.txt",
+      "source": "https://github.com/spdx/license-list-data/blob/v3.27.0/text/OFL-1.1.txt",
+      "gitBlob": "6fe84ee21ebe5d2b54dc63b53b4d5c404c083409"
+    },
+    {
+      "file": "astro-compiler-MIT.txt",
+      "source": "https://github.com/withastro/compiler-rs/blob/v0.6.0/LICENSE",
+      "gitBlob": "9352d4397f300a84df67d143d4fef2530bfd2bc1"
+    },
+    {
+      "file": "lit-BSD-3-Clause.txt",
+      "source": "https://github.com/lit/lit/blob/@lit-labs/ssr-dom-shim@1.6.0/LICENSE",
+      "gitBlob": "be7a97b60d79f596f8394b52148f9bbb5da50323"
+    },
+    {
+      "file": "rolldown-MIT.txt",
+      "source": "https://github.com/rolldown/rolldown/blob/v1.5.1/LICENSE",
+      "gitBlob": "afc0cdbabfb99ed4030bf9be2b852977f1ed72a0"
+    }
+  ],
+  "legacy": {
+    "path": "vendor/tex-svg.js",
+    "version": "3.2.1",
+    "upstream": "https://github.com/mathjax/MathJax/blob/3.2.1/es5/tex-svg.js",
+    "gitBlob": "e6c4bf0df750f49a1268669bb20eeee1239d2818",
+    "licensePath": "vendor/MATHJAX-LICENSE.txt",
+    "licenseBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "fallbacks": {
+    "@astrojs/compiler-binding-linux-x64-gnu@0.6.0": [
+      "astro-compiler-MIT.txt"
+    ],
+    "@lit-labs/ssr-dom-shim@1.6.0": [
+      "lit-BSD-3-Clause.txt"
+    ],
+    "@pagefind/default-ui@1.6.0": [
+      "pagefind-MIT.txt",
+      "pagefind-web-MIT.txt"
+    ],
+    "@pagefind/linux-x64@1.6.0": [
+      "pagefind-MIT.txt",
+      "pagefind-node-MIT.txt",
+      "pagefind-ripgrep-MIT.txt"
+    ],
+    "pagefind@1.6.0": [
+      "pagefind-MIT.txt",
+      "pagefind-node-MIT.txt",
+      "pagefind-ripgrep-MIT.txt"
+    ],
+    "@rolldown/binding-linux-x64-gnu@1.5.1": [
+      "rolldown-MIT.txt"
+    ]
+  },
+  "note": "Supplemental exact upstream texts. SPDX OFL text requires actual font copyright information (collected separately). Additional source evidence to be collected in CI."
+}
