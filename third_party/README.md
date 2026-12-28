@@ -1,0 +1,5 @@
+# Third-party notices — Landau Math Lab
+
+This directory contains original upstream license and notice texts, pinned source references and actual KaTeX font metadata for the P07 static shell. See [P07 license review](../docs/architecture/P07-license-review.md) and [source manifest](p07-license-sources.json). These are not a license grant for the project's own educational materials or code.
+
+`npm ci && npm run build` produces the static site and consolidated `apps/web/dist/THIRD_PARTY_NOTICES.txt`, `npm-license-inventory.json` and `legacy/MATHJAX-LICENSE.txt`. `npm run check:licenses` can rerun after install/build without registry access. CI also generates CycloneDX SBOM and audits emitted font metadata. Distribution is restricted to the reviewed static site, not node_modules or native build tools. Four build-only packages have declared licenses but no recovered original notice; no client matches, documented in review. Re-audit actual future release and dependency/asset changes; do not treat this as legal clearance of arbitrary packaging. Historical MathJax notice remains in vendor/MATHJAX-LICENSE.txt. No project license chosen.

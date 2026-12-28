@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "sourceCommit": "4317979a44d292a43413253c68da0a239d9506b8",
-  "workflowRun": 52325155037,
-  "job": 161829624785,
+  "sourceCommit": "79ed517be949f4748be9c4edee51a944e864a618",
+  "workflowRun": 52329934936,
+  "job": 161846092956,
   "lockSha256": "10258d5ce81ee39f0fb3f63d97e0944ba48601b9c7a50922911bca08855d9e2a",
   "source": "npm sbom --sbom-format=cyclonedx; component projection from CI log (not full CycloneDX file)",
-  "sbomSha256": "c68e848019ac36fcba7afc6112eee2e3dc4596e3f433d8476e914f0eb1f5e3c0",
+  "sbomSha256": "0468f86794152eece1cb44472ea0b459938927bec36566c8e1b27d56530132af",
   "npmAudit": "found 0 vulnerabilities",
   "components": [
     {

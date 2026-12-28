@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "date": "2026-12-28",
-  "testedCommit": "4317979a44d292a43413253c68da0a239d9506b8",
-  "workflowRun": 52325155037,
-  "job": 161829624785,
+  "testedCommit": "79ed517be949f4748be9c4edee51a944e864a618",
+  "workflowRun": 52329934936,
+  "job": 161846092956,
   "workflowConclusion": "success",
   "environment": {
     "runner": "ubuntu-24.04",
@@ -43,99 +43,129 @@
   },
   "sbom": {
     "components": 321,
-    "sha256": "c68e848019ac36fcba7afc6112eee2e3dc4596e3f433d8476e914f0eb1f5e3c0",
+    "sha256": "0468f86794152eece1cb44472ea0b459938927bec36566c8e1b27d56530132af",
     "scope": "npm SBOM of installed Linux tree; generated in CI dist; component projection retained"
   },
   "notices": {
-    "P07_NOTICES": 326,
-    "uniqueTexts": 135,
-    "sha256": "1612fee3893cf379009a524f00779a9de971195b293e59d53a093928a1bb26dd",
-    "missingNotice": [
-      [
-        "@astrojs/compiler-binding-linux-x64-gnu",
-        "0.6.0",
-        "MIT"
-      ],
-      [
-        "@bruits/satteri-linux-x64-gnu",
-        "0.11.7",
-        "MIT"
-      ],
-      [
-        "@bruits/satteri-linux-x64-gnu",
-        "0.11.7",
-        "MIT"
-      ],
-      [
-        "@bruits/satteri-linux-x64-gnu",
-        "0.10.5",
-        "MIT"
-      ],
-      [
-        "@img/sharp-libvips-linux-x64",
-        "1.3.5",
-        "LGPL-3.0-or-later"
-      ],
-      [
-        "@lit-labs/ssr-dom-shim",
-        "1.6.0",
-        "BSD-3-Clause"
-      ],
-      [
-        "@pagefind/default-ui",
-        "1.6.0",
-        "MIT"
-      ],
-      [
-        "@pagefind/linux-x64",
-        "1.6.0",
-        "MIT"
-      ],
-      [
-        "@rolldown/binding-linux-x64-gnu",
-        "1.5.1",
-        "MIT"
-      ],
-      [
-        "am-i-vibing",
-        "0.5.0",
-        "MIT"
-      ],
-      [
-        "@bruits/satteri-linux-x64-gnu",
-        "0.11.7",
-        "MIT"
-      ],
-      [
-        "boolbase",
-        "1.0.0",
-        "ISC"
-      ],
-      [
-        "pagefind",
-        "1.6.0",
-        "MIT"
-      ],
-      [
-        "piccolore",
-        "0.1.3",
-        "ISC"
-      ],
-      [
-        "process-ancestry",
-        "0.1.0",
-        "MIT"
-      ]
+    "entries": 326,
+    "uniqueTexts": 145,
+    "sha256": "702dbbfd952afa540e9d45ef21d04fd48021d7fa980b94cd8f93dd277996a62b",
+    "missingOriginalNotice": [
+      {
+        "path": "node_modules/am-i-vibing",
+        "name": "am-i-vibing",
+        "version": "0.5.0",
+        "license": "MIT",
+        "repository": {
+          "type": "git",
+          "url": "git+https://github.com:ascorbic/am-i-vibing.git",
+          "directory": "packages/am-i-vibing"
+        }
+      },
+      {
+        "path": "node_modules/boolbase",
+        "name": "boolbase",
+        "version": "1.0.0",
+        "license": "ISC",
+        "repository": {
+          "type": "git",
+          "url": "https://github.com/fb55/boolbase"
+        }
+      },
+      {
+        "path": "node_modules/piccolore",
+        "name": "piccolore",
+        "version": "0.1.3",
+        "license": "ISC",
+        "repository": "delucis/piccolore"
+      },
+      {
+        "path": "node_modules/process-ancestry",
+        "name": "process-ancestry",
+        "version": "0.1.0",
+        "license": "MIT",
+        "repository": {
+          "type": "git",
+          "url": "git+https://github.com/ascorbic/process-ancestry.git",
+          "directory": "packages/process-ancestry"
+        }
+      }
     ],
+    "buildOnlyDeclarations": [
+      {
+        "path": "node_modules/@img/sharp-libvips-linux-x64",
+        "name": "@img/sharp-libvips-linux-x64",
+        "version": "1.3.5",
+        "license": "LGPL-3.0-or-later",
+        "source": "https://registry.npmjs.org/%40img%2Fsharp-libvips-linux-x64/1.3.5",
+        "noticeCount": 2,
+        "clientMatches": 0
+      },
+      {
+        "path": "node_modules/am-i-vibing",
+        "name": "am-i-vibing",
+        "version": "0.5.0",
+        "license": "MIT",
+        "source": "https://registry.npmjs.org/am-i-vibing/0.5.0",
+        "noticeCount": 0,
+        "clientMatches": 0
+      },
+      {
+        "path": "node_modules/boolbase",
+        "name": "boolbase",
+        "version": "1.0.0",
+        "license": "ISC",
+        "source": "https://registry.npmjs.org/boolbase/1.0.0",
+        "noticeCount": 0,
+        "clientMatches": 0
+      },
+      {
+        "path": "node_modules/piccolore",
+        "name": "piccolore",
+        "version": "0.1.3",
+        "license": "ISC",
+        "source": "https://registry.npmjs.org/piccolore/0.1.3",
+        "noticeCount": 0,
+        "clientMatches": 0
+      },
+      {
+        "path": "node_modules/process-ancestry",
+        "name": "process-ancestry",
+        "version": "0.1.0",
+        "license": "MIT",
+        "source": "https://registry.npmjs.org/process-ancestry/0.1.0",
+        "noticeCount": 0,
+        "clientMatches": 0
+      }
+    ],
+    "unresolved": [],
     "undeclared": [],
-    "scope": "generated top-level notice collection in runner dist; 15 installed path entries lacked detected top-level text, not proof of missing license or legal clearance; asset and legacy notices pending"
+    "assets": 538,
+    "clientChunks": 15,
+    "clientModules": 56,
+    "fontAssets": 59,
+    "pagefindAssets": 461,
+    "legacy": {
+      "version": "3.2.1",
+      "blob": "e6c4bf0df750f49a1268669bb20eeee1239d2818",
+      "licenseBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "embedded": true
+    },
+    "scope": "Static P07 distribution only; 4 build-only original notice texts not recovered, exact package licenses documented, client module matches 0; node_modules must not be redistributed. Native dependencies excluded from static dist. Actual font metadata and source texts retained; no project license assigned."
   },
-  "status": "functional_ci_passed_license_review_pending",
+  "status": "P07_completed_static_shell",
   "notTested": [
-    "full redistribution rights audit of bundled assets and legacy",
-    "Firefox/Safari",
-    "formal performance gates",
-    "full production schema/learning engine validation"
+    "Firefox/Safari and formal performance gates (P18)",
+    "release-specific re-audit for future content, assets, dependency upgrades or any changed distribution (P18)",
+    "production schema and learning engine (P08–P19)",
+    "redistribution of node_modules/native toolchain (out of scope; prohibited by P07 packaging rule)"
   ],
-  "next": "P07 license notice review; P08 not started"
+  "next": "P08 assigned; not started; user request required",
+  "previousTechnicalRun": {
+    "testedCommit": "4317979a44d292a43413253c68da0a239d9506b8",
+    "workflowRun": 52325155037,
+    "job": 161829624785,
+    "conclusion": "success"
+  },
+  "acceptedChapters": 0
 }
