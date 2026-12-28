@@ -51,7 +51,9 @@ jobs:
         id: deps
         run: |
           set -euxo pipefail
-          # Temporary relock for the documented security override change; remove after saving the verified lock.
+          # Temporary migration in disposable runner; preserve the committed old lock in Git history.
+          echo '953a7588d33eb9ef8a076ae22488567f844da6bb3bc668854f9c5666d274b362  package-lock.json' | sha256sum -c -
+          rm package-lock.json
           npm install --package-lock-only --ignore-scripts --no-audit
           npm ci --no-audit
           npm ls --all
