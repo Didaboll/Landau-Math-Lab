@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":348,"edges":1157,"detailed":343,"pending":5,"not_outlined":88,"topics":5003},
+  "stats": {"vertices":348,"edges":1164,"detailed":348,"pending":0,"not_outlined":88,"topics":5086},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -24,7 +24,7 @@
     {"code":"SPEC","name":"Спектральная теория","count":12,"source":"docs/curriculum/SPEC.md","blob":"fb5f2276c3765ce096ffa670ad03793816ff01c2","detailed":12,"pending":0,"not_outlined":0},
     {"code":"TEN","name":"Тензорный анализ","count":18,"source":"docs/curriculum/TEN.md","blob":"dcef438878ba1a09fae89b61bb26db5be42fbfc7","detailed":18,"pending":0,"not_outlined":0},
     {"code":"DG","name":"Дифференциальная геометрия","count":22,"source":"docs/curriculum/DG.md","blob":"54d6a16f9df2f5b145611c14a4f2b37260f12aba","detailed":22,"pending":0,"not_outlined":0},
-    {"code":"LIE","name":"Теория групп и алгебр Ли","count":16,"source":"docs/curriculum/LIE.md","blob":"982f2289caf36bd064c9e655776f9488f95cdfe3","detailed":11,"pending":5,"not_outlined":0},
+    {"code":"LIE","name":"Теория групп и алгебр Ли","count":16,"source":"docs/curriculum/LIE.md","blob":"956b5ea41a17d1acd3db1d0bbdcfe62e6aa0ed2a","detailed":16,"pending":0,"not_outlined":0},
     {"code":"REP","name":"Теория представлений","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
     {"code":"SP","name":"Стохастические процессы","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
     {"code":"MP","name":"Математическая физика","count":24,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":24},
@@ -373,14 +373,14 @@
     ["LIE-06","Подгруппы, гомоморфизмы, факторы и накрытия","LIE-B","IV","outline_detailed",16,["LIE-05","DG-06","TOP-15","AA-04","TOP-14"],""],
     ["LIE-07","Присоединённое и коприсоединённое действия","LIE-C","IV","outline_detailed",16,["LIE-06","TEN-01"],""],
     ["LIE-08","Гладкие действия, однородные пространства и главные расслоения","LIE-C","IV","outline_detailed",17,["LIE-07","DG-07","DG-12","AM-19"],""],
-    ["LIE-09","Идеалы, разрешимые и нильпотентные алгебры Ли","LIE-D","IV","outline_detailed",17,["LIE-03","AA-09","LA-18"],""],
+    ["LIE-09","Идеалы, разрешимые и нильпотентные алгебры Ли","LIE-D","IV","outline_detailed",17,["LIE-03","AA-09","LA-18","LIE-07"],""],
     ["LIE-10","Полупростота, форма Киллинга и вещественные формы","LIE-D","IV","outline_detailed",17,["LIE-09","LIE-07","LA-12","DG-13"],""],
     ["LIE-11","Корни, системы корней и классификация комплексных алгебр Ли","LIE-D","IV","outline_detailed",17,["LIE-10","LA-14","LA-13"],""],
-    ["LIE-12","Группы вращений SO(2), SO(3) и геометрия вращений","LIE-E","III","outline_pending",0,["LIE-07","AM-10","AG-02"],""],
-    ["LIE-13","SU(2), кватернионы и двойное накрытие SO(3)","LIE-E","IV","outline_pending",0,["LIE-12","TOP-15","LA-15"],""],
-    ["LIE-14","SU(3), классические компактные группы и максимальные торы","LIE-E","IV","outline_pending",0,["LIE-11","LIE-13","LA-19"],""],
-    ["LIE-15","Группа Лоренца, её алгебра и накрытие SL(2,C)","LIE-F","IV","outline_pending",0,["LIE-13","DG-21","AM-24","LIE-10"],""],
-    ["LIE-16","Полупрямые произведения, группы пространства-времени и симметрии физики","LIE-F","IV","outline_pending",0,["LIE-08","LIE-15","LIE-14","AM-19"],""]
+    ["LIE-12","Группы вращений SO(2), SO(3) и геометрия вращений","LIE-E","III","outline_detailed",16,["LIE-07","AM-10","AG-02"],""],
+    ["LIE-13","SU(2), кватернионы и двойное накрытие SO(3)","LIE-E","IV","outline_detailed",16,["LIE-12","TOP-15","LA-15","TOP-16"],""],
+    ["LIE-14","SU(3), классические компактные группы и максимальные торы","LIE-E","IV","outline_detailed",17,["LIE-11","LIE-13","LA-19","DG-10","MEAS-09"],""],
+    ["LIE-15","Группа Лоренца, её алгебра и накрытие SL(2,C)","LIE-F","IV","outline_detailed",17,["LIE-13","DG-21","AM-24","LIE-10","LA-19"],""],
+    ["LIE-16","Полупрямые произведения, группы пространства-времени и симметрии физики","LIE-F","IV","outline_detailed",17,["LIE-08","LIE-15","LIE-14","AM-19","AA-07","AM-06"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
