@@ -8,5 +8,5 @@ s=re.sub(r'<script defer src="([^"]+)"></script>',lambda m:'<script defer>\n'+re
 parts=re.findall(r'<script defer>.*?</script>',s,re.S)
 s=re.sub(r'<script defer>.*?</script>','',s,flags=re.S)
 s=s.replace('</body>', ''.join(x.replace('<script defer>','<script>') for x in parts)+'</body>')
-(root.parent/'landau_math_lab_7_chapter.html').write_text(s)
-print('Built standalone:',root.parent/'landau_math_lab_7_chapter.html')
+(root/'releases/landau_math_lab_nova.html').write_text(s)
+print('Built standalone:',root/'releases/landau_math_lab_nova.html')
