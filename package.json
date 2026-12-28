@@ -20,6 +20,14 @@
     "build": "npm run check:curriculum && npm run prepare:web && npm run build --workspace @landau/web && npm run check:build",
     "preview": "npm run preview --workspace @landau/web",
     "sbom": "npm sbom --sbom-format=cyclonedx",
-    "check:build": "node scripts/check_web_dist.mjs"
+    "check:build": "node scripts/check_web_dist.mjs",
+    "check:types": "npm run check:types --workspace @landau/web"
+  },
+  "overrides": {
+    "svgo@4.1.0": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0",
+      "domutils": "4.1.2"
+    }
   }
 }

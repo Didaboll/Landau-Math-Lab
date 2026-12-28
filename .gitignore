@@ -7,3 +7,5 @@ apps/web/public/legacy/
 .env
 .env.*
 *.local
+apps/web/public/THIRD_PARTY_NOTICES.md
+apps/web/public/THIRD_PARTY_LICENSES.txt

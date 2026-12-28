@@ -19,6 +19,7 @@ for(const p of makePages(c).keys()){
 }
 const legacy=readFileSync(join(dist,"legacy/ten-12.html")),source=readFileSync(join(root,"releases/landau_math_lab_7_chapter.html"));
 assert(legacy.equals(source),"Legacy release changed");
+for(const name of ["THIRD_PARTY_NOTICES.md","THIRD_PARTY_LICENSES.txt"])assert(readFileSync(join(dist,name)).equals(readFileSync(join(root,name))),"Missing or altered license notice: "+name);
 const smoke=readFileSync(join(dist,"smoke/index.html"),"utf8");
 assert(smoke.includes("katex")&&smoke.includes("astro-island"),"Missing formula/island markup");
-console.log(JSON.stringify({builtPages:n,legacyPreserved:true,formulaAndIslandMarkup:true,scope:"static output only; browser tests required"}));
+console.log(JSON.stringify({builtPages:n,legacyPreserved:true,licensesPreserved:true,formulaAndIslandMarkup:true,scope:"static output only; browser tests required"}));
