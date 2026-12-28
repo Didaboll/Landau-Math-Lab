@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":418,"edges":1446,"detailed":412,"pending":6,"not_outlined":18,"topics":6155},
+  "stats": {"vertices":418,"edges":1456,"detailed":418,"pending":0,"not_outlined":18,"topics":6259},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -28,7 +28,7 @@
     {"code":"REP","name":"Теория представлений","count":14,"source":"docs/curriculum/REP.md","blob":"8cf03f6e79790de21b75245fa218416af94d336b","detailed":14,"pending":0,"not_outlined":0},
     {"code":"SP","name":"Стохастические процессы","count":14,"source":"docs/curriculum/SP.md","blob":"5bcea9f880f62a9a86fdd4cc9fe68efca1b8dcda","detailed":14,"pending":0,"not_outlined":0},
     {"code":"MP","name":"Математическая физика","count":24,"source":"docs/curriculum/MP.md","blob":"5dd7b23b8f26fb99bc3708eb0e447af29afc1835","detailed":24,"pending":0,"not_outlined":0},
-    {"code":"AT","name":"Алгебраическая топология","count":18,"source":"docs/curriculum/AT.md","blob":"ae4508e90cf439939b58ecf1646067652d991661","detailed":12,"pending":6,"not_outlined":0},
+    {"code":"AT","name":"Алгебраическая топология","count":18,"source":"docs/curriculum/AT.md","blob":"31ae62fe9c89317795ec51f7952ec41ffffe1dd0","detailed":18,"pending":0,"not_outlined":0},
     {"code":"DT","name":"Дифференциальная топология","count":18,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":18}
   ],
   "chapter_fields": ["id","title","section","level","status","topics","prerequisites","external"],
@@ -445,12 +445,12 @@
     ["AT-10","Когомологии де Рама и сравнение с сингулярной теорией","AT-D","IV","outline_detailed",17,["AT-09","DG-09","DG-11","DG-03","DG-08"],""],
     ["AT-11","Ориентация, фундаментальный класс и двойственность Пуанкаре","AT-D","IV","outline_detailed",17,["AT-09","AT-06","TOP-12","DG-10","AT-07"],""],
     ["AT-12","Двойственность Лефшеца и Александера, пересечения и связывание","AT-D","V","outline_detailed",17,["AT-11","AT-10","TOP-11"],""],
-    ["AT-13","Фибрации, расслоения и точная гомотопическая последовательность","AT-E","IV","outline_pending",0,["AT-02","DG-07","LIE-08"],""],
-    ["AT-14","Классифицирующие пространства и универсальные расслоения","AT-E","IV","outline_pending",0,["AT-13","AT-09"],""],
-    ["AT-15","Классы Штифеля–Уитни, Том и эйлеров класс","AT-F","IV","outline_pending",0,["AT-14","AT-11"],""],
-    ["AT-16","Классы Черна, Понтрягина и теория Черна–Вейля","AT-F","IV","outline_pending",0,["AT-15","AT-10","DG-12","LIE-14"],""],
-    ["AT-17","Фильтрованные комплексы и спектральная последовательность Серра","AT-F","V","outline_pending",0,["AT-08","AT-13","AT-09"],""],
-    ["AT-18","Топологические инварианты физических моделей и препятствия","AT-G","V","outline_pending",0,["AT-16","AT-17","REP-10","MP-18"],""]
+    ["AT-13","Фибрации, расслоения и точная гомотопическая последовательность","AT-E","IV","outline_detailed",17,["AT-02","DG-07","LIE-08","AT-06","LIE-13"],""],
+    ["AT-14","Классифицирующие пространства и универсальные расслоения","AT-E","IV","outline_detailed",17,["AT-13","AT-09","TOP-11","AA-05"],""],
+    ["AT-15","Классы Штифеля–Уитни, Том и эйлеров класс","AT-F","IV","outline_detailed",17,["AT-14","AT-11","AT-08"],""],
+    ["AT-16","Классы Черна, Понтрягина и теория Черна–Вейля","AT-F","IV","outline_detailed",17,["AT-15","AT-10","DG-12","LIE-14","TEN-16"],""],
+    ["AT-17","Фильтрованные комплексы и спектральная последовательность Серра","AT-F","V","outline_detailed",18,["AT-08","AT-13","AT-09","AT-15"],""],
+    ["AT-18","Топологические инварианты физических моделей и препятствия","AT-G","V","outline_detailed",18,["AT-16","AT-17","REP-10","MP-18","AT-12","SPEC-06","REP-13"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
