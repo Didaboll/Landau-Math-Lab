@@ -60,13 +60,12 @@ with subprocess.Popen(["npm","run","preview"],cwd=ROOT,start_new_session=True,
             expect(button).to_have_text("Тест интерактивности: 0")
             button.click()
             expect(button).to_have_text("Тест интерактивности: 1")
-            # Switch using the real theme selector, if present; never set synthetic theme flags.
-            select=page.locator("starlight-theme-select select").first
-            if not select.count():
-                select=page.locator("select").filter(has=page.locator("option[value='dark']")).first
-            expect(select).to_be_attached()
+            # Nova supplies an accessible toggle button (not the Starlight select).
+            theme_button=page.get_by_role("button",name=re.compile(r"тем|theme|оформлен|режим",re.I)).filter(visible=True).first
+            expect(theme_button).to_be_visible()
             for theme in ["light","dark"]:
-                select.select_option(theme)
+                if page.locator("html").get_attribute("data-theme")!=theme:
+                    theme_button.click()
                 expect(page.locator("html")).to_have_attribute("data-theme",theme)
                 check(page.locator("h1").first.evaluate("(el)=>getComputedStyle(el).backgroundImage")== "none","heading gradient "+theme)
             page.goto(URL+"routes/",wait_until="load")
