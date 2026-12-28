@@ -51,11 +51,11 @@ jobs:
         id: deps
         run: |
           set -euxo pipefail
-          if [ ! -f package-lock.json ]; then
-            npm install --package-lock-only --ignore-scripts --no-audit
-          fi
+          # Temporary relock for the documented security override change; remove after saving the verified lock.
+          npm install --package-lock-only --ignore-scripts --no-audit
           npm ci --no-audit
           npm ls --all
+          node --input-type=module -e 'import {optimize} from "svgo"; const r=optimize("<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2 2\"><style>.a {fill:red}</style><path class=\"a\" d=\"M0 0h2v2Z\"/></svg>"); if(!r.data.includes("<svg")) throw Error("SVGO smoke"); console.log("P07_SVGO=passed")'
           node scripts/p07_lock_evidence.mjs
       - name: Verify static build
         run: npm run build

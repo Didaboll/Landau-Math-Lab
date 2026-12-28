@@ -30,7 +30,7 @@ with subprocess.Popen(["npm","run","preview"],cwd=ROOT,start_new_session=True,
         print("P07_HTTP_CHAPTERS=436",flush=True)
         with sync_playwright() as pw:
             browser=pw.chromium.launch()
-            ctx=browser.new_context()
+            ctx=browser.new_context(color_scheme='light')
             errors=[];blocked=[];bad=[]
             def intercept(route):
                 u=route.request.url
@@ -60,20 +60,31 @@ with subprocess.Popen(["npm","run","preview"],cwd=ROOT,start_new_session=True,
             expect(button).to_have_text("Тест интерактивности: 0")
             button.click()
             expect(button).to_have_text("Тест интерактивности: 1")
-            # Nova supplies an accessible toggle button (not the Starlight select).
-            theme_button=page.get_by_role("button",name=re.compile(r"тем|theme|оформлен|режим",re.I)).filter(visible=True).first
-            expect(theme_button).to_be_visible()
+            print("P07_LAYOUTS="+str(n)+" KATEX_AND_REACT=passed",flush=True)
+            # Select or button, depending on the installed Nova version.
+            # Exercise the actual UI; don't set data-theme or localStorage from the test.
+            theme_pattern=re.compile(r"тем|theme|оформлен|режим|цвет|color|scheme|appearance|mode",re.I)
+            theme_select=page.locator("select").filter(has=page.locator("option[value='dark']")).filter(visible=True).first
+            theme_button=page.locator("astro-theme-toggle button, theme-toggle button, button[data-theme-toggle], button[data-toggle-theme], button[id*='theme' i], button[class*='theme-toggle' i]").filter(visible=True).first
+            if not theme_button.count():
+                theme_button=page.get_by_role("button",name=theme_pattern).filter(visible=True).first
+            print("P07_THEME_DOM "+json.dumps(page.locator("button,select,[role='switch']").evaluate_all("(els)=>els.slice(0,40).map(e=>({tag:e.tagName,id:e.id,role:e.getAttribute('role'),aria:e.getAttribute('aria-label'),title:e.title,text:(e.textContent||'').trim().slice(0,80),visible:!!(e.offsetWidth||e.offsetHeight||e.getClientRects().length)}))"),ensure_ascii=False),flush=True)
             for theme in ["light","dark"]:
-                if page.locator("html").get_attribute("data-theme")!=theme:
+                if theme_select.count():
+                    theme_select.select_option(theme)
+                elif page.locator("html").get_attribute("data-theme")!=theme:
+                    expect(theme_button).to_be_visible()
                     theme_button.click()
                 expect(page.locator("html")).to_have_attribute("data-theme",theme)
                 check(page.locator("h1").first.evaluate("(el)=>getComputedStyle(el).backgroundImage")== "none","heading gradient "+theme)
+            print("P07_THEMES=2",flush=True)
             page.goto(URL+"routes/",wait_until="load")
             picker=page.locator("#p07-route")
             expect(picker.locator("option")).to_have_count(12)
             for route in route_index["routes"]:
                 picker.select_option(route["id"])
-                expect(page.get_by_text(str(route["chapters"])+" глав.",exact=False).first).to_be_visible()
+                expect(picker.locator("xpath=..").locator("p[aria-live=polite]")).to_contain_text(str(route["chapters"])+" глав.")
+            print("P07_ROUTE_OPTIONS=12",flush=True)
             # Actual Pagefind UI with external requests blocked.
             page.goto(URL,wait_until="load")
             page.locator("button[data-open-modal]").filter(visible=True).first.click()
