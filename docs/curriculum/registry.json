@@ -3,7 +3,7 @@
   "graph_status": "preliminary_until_P04",
   "edge_direction": "chapter_to_prerequisite",
   "planned_slots": 436,
-  "stats": {"vertices":310,"edges":1010,"detailed":304,"pending":6,"not_outlined":126,"topics":4373},
+  "stats": {"vertices":310,"edges":1014,"detailed":310,"pending":0,"not_outlined":126,"topics":4475},
   "disciplines": [
     {"code":"FND","name":"Фундаментальные вспомогательные модули","count":12,"source":"docs/curriculum/FND.md","blob":"f2b942708d150307521d6c0211c7f7fef3d1d8c1","detailed":12,"pending":0,"not_outlined":0},
     {"code":"AG","name":"Аналитическая геометрия","count":10,"source":"docs/curriculum/AG.md","blob":"7da74fd1e04464c3023a8b15e0abb68275e08270","detailed":10,"pending":0,"not_outlined":0},
@@ -22,7 +22,7 @@
     {"code":"FA","name":"Функциональный анализ","count":18,"source":"docs/curriculum/FA.md","blob":"d0b2bf55bb90bad8d62f69969df14cab9f977804","detailed":18,"pending":0,"not_outlined":0},
     {"code":"DIST","name":"Обобщённые функции","count":10,"source":"docs/curriculum/DIST.md","blob":"52f5c8f42ed4faf42964d7e09060f8c354be7782","detailed":10,"pending":0,"not_outlined":0},
     {"code":"SPEC","name":"Спектральная теория","count":12,"source":"docs/curriculum/SPEC.md","blob":"fb5f2276c3765ce096ffa670ad03793816ff01c2","detailed":12,"pending":0,"not_outlined":0},
-    {"code":"TEN","name":"Тензорный анализ","count":18,"source":"docs/curriculum/TEN.md","blob":"fcdf72d6388141fcd8b1f696e8a44a8ffbc8380d","detailed":12,"pending":6,"not_outlined":0},
+    {"code":"TEN","name":"Тензорный анализ","count":18,"source":"docs/curriculum/TEN.md","blob":"dcef438878ba1a09fae89b61bb26db5be42fbfc7","detailed":18,"pending":0,"not_outlined":0},
     {"code":"DG","name":"Дифференциальная геометрия","count":22,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":22},
     {"code":"LIE","name":"Теория групп и алгебр Ли","count":16,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":16},
     {"code":"REP","name":"Теория представлений","count":14,"source":null,"blob":null,"detailed":0,"pending":0,"not_outlined":14},
@@ -337,12 +337,12 @@
     ["TEN-10","Дифференцирование полей, скобка Ли и производная Ли","TEN-D","IV","outline_detailed",16,["TEN-07","TEN-06","MA-23","ODE-13","ODE-06"],""],
     ["TEN-11","Аффинная связность и коэффициенты Кристоффеля","TEN-D","IV","outline_detailed",16,["TEN-10","TEN-08"],""],
     ["TEN-12","Ковариантное дифференцирование тензорных полей","TEN-D","IV","outline_detailed",16,["TEN-11","TEN-09","VA-07","TEN-04"],""],
-    ["TEN-13","Кручение, совместимость с метрикой и связность Леви–Чивиты","TEN-E","IV","outline_pending",0,["TEN-12"],""],
-    ["TEN-14","Параллельный перенос и голономия вдоль кривых","TEN-E","IV","outline_pending",0,["TEN-13","ODE-08","ODE-10"],""],
-    ["TEN-15","Геодезические и вариационные принципы","TEN-E","IV","outline_pending",0,["TEN-14","CV-03","AM-04","ODE-05"],""],
-    ["TEN-16","Тензор кривизны и структурные уравнения","TEN-F","IV","outline_pending",0,["TEN-13","TEN-14","TEN-10"],""],
-    ["TEN-17","Симметрии кривизны, тождества Бианки и тензор Риччи","TEN-F","IV","outline_pending",0,["TEN-16","TEN-09"],""],
-    ["TEN-18","Тензорные уравнения физики и геодезическое отклонение","TEN-F","IV","outline_pending",0,["TEN-17","TEN-15","AM-24","VA-10"],""]
+    ["TEN-13","Кручение, совместимость с метрикой и связность Леви–Чивиты","TEN-E","IV","outline_detailed",17,["TEN-12"],""],
+    ["TEN-14","Параллельный перенос и голономия вдоль кривых","TEN-E","IV","outline_detailed",17,["TEN-13","ODE-08","ODE-10","TOP-08"],""],
+    ["TEN-15","Геодезические и вариационные принципы","TEN-E","IV","outline_detailed",17,["TEN-14","CV-03","AM-04","ODE-05","MA-25"],""],
+    ["TEN-16","Тензор кривизны и структурные уравнения","TEN-F","IV","outline_detailed",17,["TEN-13","TEN-14","TEN-10","TEN-06"],""],
+    ["TEN-17","Симметрии кривизны, тождества Бианки и тензор Риччи","TEN-F","IV","outline_detailed",17,["TEN-16","TEN-09"],""],
+    ["TEN-18","Тензорные уравнения физики и геодезическое отклонение","TEN-F","IV","outline_detailed",17,["TEN-17","TEN-15","AM-24","VA-10","CV-03"],""]
   ],
   "candidate_bridges": {"AG-06":["LA-05","LA-12","LA-15"],"AG-07":["LA-05","LA-15","LA-16"],"AG-09":["LA-01","LA-02","LA-05","LA-06","LA-07","LA-16"],"AG-10":["FND-07","LA-01","LA-06","LA-07","LA-09"],"LA-22":["MA-13","MA-16","MA-17","MA-18","MA-19","ODE-08"]}
 }
